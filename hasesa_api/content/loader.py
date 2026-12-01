@@ -5,7 +5,7 @@ rules and error messages, so a bad file fails the same way it always has.
 """
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 
@@ -24,6 +24,8 @@ from hasesa_api.content.models import (
     Module,
     ModuleFront,
     ModuleSummary,
+    PathFront,
+    PathStage,
     SampleRef,
     Step,
     StepFront,
@@ -46,6 +48,8 @@ class ContentError(Exception):
 class Content:
     modules: list[Module]
     concepts: dict[str, Concept]  # in file-name order
+    # The project path (content/path.md): stages of open modules, in the suggested order.
+    path: list[PathStage] = field(default_factory=list)
 
     def module(self, module_id: str) -> Module | None:
         return next((m for m in self.modules if m.id == module_id), None)
@@ -228,7 +232,36 @@ def load_content(root: Path = CONTENT_DIR) -> Content:
     concepts = {
         cid: c.model_copy(update={"locked": not c.public and cid not in open_units}) for cid, c in concepts.items()
     }
-    return Content(modules=modules, concepts=concepts)
+    return Content(modules=modules, concepts=concepts, path=_load_path(root, modules))
+
+
+def _load_path(root: Path, modules: list[Module]) -> list[PathStage]:
+    """The project path. Optional (test fixtures have none); when present, it must
+    list every open module exactly once, and nothing else."""
+    file = root / "path.md"
+    if not file.is_file():
+        return []
+    data, _ = _read(file, root)
+    stages = _parse(PathFront, data, file, root).stages
+    where = f"Invalid content in {file.relative_to(root.parent)}"
+    open_ids = {m.id for m in modules if not m.locked}
+    all_ids = {m.id for m in modules}
+    seen: list[str] = []
+    for s in stages:
+        for step in s.modules:
+            if step.module not in all_ids:
+                raise ContentError(f'{where}:\n  {s.id}: unknown module "{step.module}"')
+            if step.module not in open_ids:
+                raise ContentError(f'{where}:\n  {s.id}: "{step.module}" is locked, so it can\'t be on the path')
+            if step.module in seen:
+                raise ContentError(f'{where}:\n  {s.id}: "{step.module}" is already on the path')
+            seen.append(step.module)
+    if len({s.id for s in stages}) != len(stages):
+        raise ContentError(f"{where}:\n  stages: two stages have the same id")
+    missing = sorted(open_ids - set(seen))
+    if missing:
+        raise ContentError(f"{where}:\n  open modules missing from the path: {', '.join(missing)}")
+    return stages
 
 
 @lru_cache

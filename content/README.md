@@ -97,3 +97,7 @@ What students do, what to notice, and the question it leaves them with.
 ## Guide's version: `modules/<id>/guide.md`
 
 Plain Markdown, no header. It covers preparation, timing, the answer key and expected results, where students get stuck, questions to ask, the safety briefing, and how to judge each sign-off item.
+
+## The project path (`path.md`)
+
+`path.md` is the suggested order of the open modules, project first: each build brings in the theory it needs, and later builds reuse it. It is the Academy page's main way in; the textbook units are a lookup beside it. Its front matter is a list of `stages`, each with an `id` (slug), `title`, `summary` and `modules`, and each module entry has a `module` id and `why`, one short sentence telling the student what this build adds. Every open module must appear exactly once, and locked modules can't appear. The API serves it at `/v1/path` and in the content bundle.
