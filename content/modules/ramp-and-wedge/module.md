@@ -9,6 +9,7 @@ whatYouBuild: "A plank ramp you can set to three slopes, a results table and gra
 hours: 2
 trailer: { youtubeId: "WJecWH3cKLY", credit: "Khan Academy India - English" }
 status: ai-draft
+textbookUnit: 5
 publicSample: simple-machines
 materials:
   - { item: "A smooth, straight plank or shelf board about 1.8 m long and 15–25 cm wide, one per team", note: "Timber yards in Merkato and on most main roads will cut one. A smooth melamine shelf board is even better." }

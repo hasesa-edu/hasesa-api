@@ -9,6 +9,7 @@ whatYouBuild: "A working bottle thermometer: a small glass bottle of coloured wa
 hours: 2
 trailer: { youtubeId: "2DMqlIragw4", credit: "Royal Society of Chemistry" }
 status: ai-draft
+textbookUnit: 7
 publicSample: thermometry
 materials:
   - { item: "Small glass bottles, 100–150 mL, with a narrow neck, 1 per team plus spares", note: "Empty cough-syrup or medicine bottles are ideal; ask a pharmacy. A bigger bottle makes the liquid shoot out of the top of the straw in warm water. A small plastic bottle works too, but don't squeeze it and never use it above 60 °C." }

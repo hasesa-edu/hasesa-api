@@ -9,6 +9,7 @@ whatYouBuild: "A zeer: a small unglazed clay pot inside a bigger one, with wet s
 hours: 8
 trailer: { youtubeId: "ZNKifJHqScc", credit: "Practical Action" }
 status: ai-draft
+textbookUnit: 7
 publicSample: heat-transfer
 materials:
   - { item: "Two unglazed clay pots per team, one fitting inside the other with a 3–5 cm gap all round (for example a large ensira or flower pot outside, a small dist or flower pot inside)", note: "Potters at Kechene and clay-pot sellers in Merkato, or terracotta flower pots from roadside plant nurseries. The outer pot must be unglazed and unpainted so water can seep through. Plug any drainage hole with a cork or a lump of clay." }

@@ -9,6 +9,7 @@ whatYouBuild: "A friction table and a graph of friction force against normal for
 hours: 2
 trailer: { youtubeId: "joYnxJNL2UA", credit: "Science Buddies" }
 status: ai-draft
+textbookUnit: 4
 publicSample: friction
 materials:
   - { item: "A hanging luggage scale (up to 25–50 kg), one per team", note: "Luggage and electronics shops in Merkato, and many supermarkets. A spring kind with a dial or a sliding pointer is best, because you can watch it climb and drop. A digital one also works if you film its screen." }

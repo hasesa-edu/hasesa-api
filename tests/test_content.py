@@ -291,6 +291,20 @@ def test_only_pilot_modules_are_open() -> None:
     assert {m.id for m in content.modules if not m.locked} == PILOT
 
 
+def test_every_open_module_names_a_textbook_unit_it_is_tagged_with() -> None:
+    for m in content.modules:
+        if m.locked:
+            continue
+        assert m.textbookUnit, f"{m.id}: set textbookUnit (1-7)"
+        tagged = {
+            int(c.code.split(".")[0])
+            for u in module_units(m)
+            for c in content.concepts[u].curriculum
+            if c.subject == "physics" and c.grade == 9 and c.code and c.code[0].isdigit()
+        }
+        assert m.textbookUnit in tagged, f"{m.id}: textbookUnit {m.textbookUnit} isn't in its tags {sorted(tagged)}"
+
+
 def test_a_unit_is_locked_only_when_no_open_module_uses_it() -> None:
     open_units = {u for m in content.modules if not m.locked for u in module_units(m)}
     for c in content.concepts.values():

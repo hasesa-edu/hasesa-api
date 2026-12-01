@@ -9,6 +9,7 @@ whatYouBuild: "A four-rope block and tackle made from hardware-shop pulley wheel
 hours: 2
 trailer: { youtubeId: "pHKNWcwvbk4", credit: "Omni Calculator" }
 status: ai-draft
+textbookUnit: 5
 publicSample: simple-machines
 materials:
   - { item: "Small single pulley wheels with a hook or eye (about 50 mm wheel), 4 per team", note: "Hardware shops in Merkato and along main roads sell them for clotheslines and curtains. Steel ones with a metal axle run best. No pulleys? See the guide's notes for a pulley made from a thread spool and a wire coat hanger." }

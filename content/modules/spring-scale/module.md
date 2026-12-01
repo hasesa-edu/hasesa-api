@@ -9,6 +9,7 @@ whatYouBuild: "A working spring scale: a hardware-shop spring hanging in front o
 hours: 2
 trailer: { youtubeId: "ZG2XJut8TeU", credit: "FuseSchool - Global Education" }
 status: ai-draft
+textbookUnit: 4
 publicSample: springs-and-hookes-law
 materials:
   - { item: "An extension spring (door spring) about 20–30 cm long, 1 per team plus 2 spares", note: "Hardware shops in Merkato and along main roads sell them for screen doors, gates and beds. The guide tests them first: a full 1 L bottle should stretch the spring 5–10 cm, and it must go back to its first length after a 2 L bottle. Buy all the same kind." }

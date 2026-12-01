@@ -9,6 +9,7 @@ whatYouBuild: "A seconds pendulum: a steel nut on a string, clipped to a stick, 
 hours: 2
 trailer: { youtubeId: "yVkdfJ9PkRQ", credit: "Harvard Natural Sciences Lecture Demonstrations" }
 status: ai-draft
+textbookUnit: 6
 publicSample: fair-tests
 materials:
   - { item: "Large steel nuts (M16–M20, 30–60 g each), 3 per team", note: "Hardware shops in Merkato or along any main road. Small padlocks or a bolt with two nuts also work." }

@@ -9,6 +9,7 @@ whatYouBuild: "A six-bottle orchestra tuned to the tizita scale, a graph of freq
 hours: 2
 trailer: { youtubeId: "P_MNc92tT_o", credit: "Questacon" }
 status: ai-draft
+textbookUnit: 6
 publicSample: sound
 materials:
   - { item: "Identical glass bottles (soft-drink or mineral-water bottles, about 300–350 mL), 7 per team", note: "Shops and cafés sell or lend empty returnable bottles; ask for a few birr deposit each. They must all be the same kind. Check every one for chips and cracks." }

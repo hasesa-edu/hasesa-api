@@ -9,6 +9,7 @@ whatYouBuild: "A sag-wire expansion meter: a steel wire stretched between two na
 hours: 2
 trailer: { youtubeId: "hdd3INceCBU", credit: "STRICTLY LOGICAL" }
 status: ai-draft
+textbookUnit: 7
 publicSample: thermal-expansion
 materials:
   - { item: "For the guide's hook: two large steel washers (about 30 mm across), a small wooden block with two nails, and metal kitchen tongs or pliers", note: "Washers and nails from any hardware shop; tongs from kitchenware shops in Merkato. The guide taps the nails in until a cold washer just squeezes through." }

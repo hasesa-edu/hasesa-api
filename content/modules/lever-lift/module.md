@@ -9,6 +9,7 @@ whatYouBuild: "A plank-and-brick lever that lifts a 15 kg sack of sand with a pu
 hours: 2
 trailer: { youtubeId: "YlYEi0PgG1g", credit: "TED-Ed" }
 status: ai-draft
+textbookUnit: 5
 publicSample: levers-and-moments
 materials:
   - { item: "30 cm rulers (flat, not bendy) and round pencils, one each per team" }

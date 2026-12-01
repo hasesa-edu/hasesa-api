@@ -10,6 +10,7 @@ whatYouBuild: "A water rocket from a 1.5–2 L fizzy-drink bottle with cardboard
 hours: 8
 trailer: { youtubeId: "zrtNAKoDhec", credit: "MITx Videos" }
 status: ai-draft
+textbookUnit: 4
 publicSample: forces-and-motion
 materials:
   - { item: "1.5 L or 2 L fizzy-drink bottles (soda or Ambo-style sparkling water), 3 per team", note: "Only bottles made for fizzy drinks: they are built to hold pressure. Still-water bottles are too thin. Ask cafés and shops for empties." }

@@ -9,6 +9,7 @@ whatYouBuild: "A double-box solar oven: a cardboard box inside a bigger one with
 hours: 8
 trailer: { youtubeId: "Ofn7jqPDTeY", credit: "National Geographic" }
 status: ai-draft
+textbookUnit: 7
 publicSample: heat-transfer
 materials:
   - { item: "Two cardboard boxes per team, one about 5 cm smaller all round than the other", note: "Shops and supermarkets give them away." }
