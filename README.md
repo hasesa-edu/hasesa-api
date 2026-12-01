@@ -87,7 +87,7 @@ guide notes return 403 "This isn't part of the pilot yet." A concept unit is
 locked when it isn't public and no open module uses it. The same 403 applies
 to its page, its answers and test-outs, to starting or saving steps in a
 locked module (dropping one is still allowed), and to grounding chat on either.
-The Grade 9 Physics pilot keeps 13 modules open.
+The Grade 9 Physics pilot keeps 26 modules open.
 
 Problem answers and explanations are never sent to apps. The website
 downloads the bundle when it builds. After a push to `main` that changes
