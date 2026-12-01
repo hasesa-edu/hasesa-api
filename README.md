@@ -81,6 +81,14 @@ access rules enforced here:
 | `GET /v1/content/bundle` | the website's server only (HTTP Basic with its client secret); includes answers |
 | `GET /v1/content/version` | anyone: the deployed commit and a content hash |
 
+**Pilot locking.** A module with `locked: true` in its front matter is
+listed with `"locked": true`, and its overview stays public. Its steps and
+guide notes return 403 "This isn't part of the pilot yet." A concept unit is
+locked when it isn't public and no open module uses it. The same 403 applies
+to its page, its answers and test-outs, to starting or saving steps in a
+locked module (dropping one is still allowed), and to grounding chat on either.
+The Grade 9 Physics pilot keeps 11 modules open.
+
 Problem answers and explanations are never sent to apps. The website
 downloads the bundle when it builds. After a push to `main` that changes
 content, the `Content live` workflow waits for the API deploy and rebuilds the
