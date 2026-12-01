@@ -3,6 +3,7 @@ title: The measurement rally
 kind: investigate
 minutes: 45
 units: [measurement-and-units, fair-tests, density]
+video: { youtubeId: "1RWtnbjWFrQ", credit: "Chemistry in a Nutshell" }
 summary: "Visit five stations to measure length, mass, time, volume and temperature, using clever tricks for tiny things and giving every result an honest uncertainty."
 ---
 ## Theory: measuring well

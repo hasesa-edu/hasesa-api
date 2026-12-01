@@ -3,6 +3,7 @@ title: Build the windlass
 kind: build
 minutes: 25
 units: [simple-machines, levers-and-moments]
+video: { youtubeId: "FT_5lICNVtw", credit: "Next Generation Science" }
 summary: "Build a windlass from a broom handle, two chairs and a crank arm, and see why a wheel and axle is a lever that keeps on turning."
 ---
 ## Build: the frame and the axle (10 minutes)

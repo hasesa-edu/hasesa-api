@@ -3,6 +3,7 @@ title: When waves meet
 kind: investigate
 minutes: 30
 units: [superposition, waves-and-vibrations]
+video: { youtubeId: "5raMmc7BeEY", credit: "A-level Physics, Explained" }
 summary: "Make two pulses meet on a slinky, then make two sets of ripples cross in the tank, find the calm lines and measure the path difference to one of them."
 ---
 ## Theory: superposition

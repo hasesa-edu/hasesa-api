@@ -3,6 +3,7 @@ title: Race across the field
 kind: investigate
 minutes: 35
 units: [sound, fair-tests, scientific-notation]
+video: { youtubeId: "2mlBh5d1IUY", credit: "FuseSchool - Global Education" }
 summary: "Measure 150 m with a tape, time the delay between seeing and hearing a clap with many timers, then average the timings and calculate the speed of sound."
 ---
 ## Do: measure the distance (8 minutes)

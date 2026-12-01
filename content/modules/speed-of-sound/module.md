@@ -7,6 +7,7 @@ hook: "Your guide walks to the far end of the school field and bangs a cooking p
 goal: "Show that sound needs something to travel through, then measure the speed of sound in air two ways: by timing the gap between seeing and hearing a bang across a measured distance, and by clapping in time with an echo from a large wall. Compare your results with the temperature rule v ≈ 331 + 0.6T and use the speed of sound to work out how far away a storm is."
 whatYouBuild: "A string-and-cup telephone, and two measurements of the speed of sound in the air of your own school, each from many timings averaged, compared with each other and with the temperature rule."
 hours: 2
+trailer: { youtubeId: "1kjAkuwYx2M", credit: "Branch Education" }
 status: ai-draft
 publicSample: sound
 materials:

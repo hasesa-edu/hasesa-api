@@ -3,6 +3,7 @@ title: Build the scale
 kind: build
 minutes: 30
 units: [springs-and-hookes-law, forces-and-motion]
+video: { youtubeId: "cCZZk2EvzF4", credit: "Mr Doey" }
 summary: "Use your spring constant to mark a card scale in newtons, check it with a bottle of water, then weigh packets with hidden labels."
 ---
 ## Theory: spring scales

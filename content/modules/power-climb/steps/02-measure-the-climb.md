@@ -3,6 +3,7 @@ title: Measure the climb
 kind: investigate
 minutes: 25
 units: [work-and-energy, forces-and-motion]
+video: { youtubeId: "YSgSfFtvWN0", credit: "MooMooMath and Science" }
 summary: "Find each climber's weight in newtons and the vertical height of the stairs, then calculate the work each person does climbing."
 ---
 ## Do: the height of the stairs (10 minutes)

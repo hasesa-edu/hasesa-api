@@ -3,6 +3,7 @@ title: Only 93 °C?
 kind: hook
 minutes: 20
 units: [thermometry]
+video: { youtubeId: "4iOjyT3Uphs", credit: "Science World" }
 summary: "Watch the guide boil water that stops at about 93 °C, then find out with three bowls of water how easily your hands are fooled."
 ---
 ## Watch

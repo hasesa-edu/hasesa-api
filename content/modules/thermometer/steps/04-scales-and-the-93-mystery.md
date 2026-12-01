@@ -3,6 +3,7 @@ title: Scales and the 93 °C mystery
 kind: finish
 minutes: 30
 units: [thermometry]
+video: { youtubeId: "kEkdoMh_6WY", credit: "2 Minute Classroom" }
 summary: "Convert between Celsius, Fahrenheit and Kelvin, compare boiling points across Ethiopia, meet the thermometers people really use, and explain the 93 °C mystery."
 ---
 ## Theory: three scales

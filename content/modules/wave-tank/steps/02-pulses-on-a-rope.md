@@ -3,6 +3,7 @@ title: Pulses on a rope
 kind: investigate
 minutes: 30
 units: [waves-and-vibrations, superposition]
+video: { youtubeId: "E8KUQCu7UYE", credit: "Animated Science" }
 summary: "Send pulses along a slinky and a rope: see transverse and longitudinal waves, time how fast a pulse travels, and watch it reflect from a fixed end and a free end."
 ---
 ## Theory: what is a wave?

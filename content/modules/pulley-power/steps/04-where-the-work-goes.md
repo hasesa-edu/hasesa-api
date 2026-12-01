@@ -3,6 +3,7 @@ title: Where the work goes
 kind: finish
 minutes: 30
 units: [simple-machines, energy-and-power]
+video: { youtubeId: "7BOLR7vqMWw", credit: "Southwest Tech Math/Science Center" }
 summary: "Compare the work you put in with the work done on the bucket, explain the lost work, design a hoist for a building site, and solve the mystery."
 ---
 ## Theory: work in, work out

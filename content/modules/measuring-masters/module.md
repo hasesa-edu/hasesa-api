@@ -7,6 +7,7 @@ hook: "Your guide puts two bags of coffee on the desk. Both are labelled \"1 kil
 goal: "Find out why body units like the sinzir and kend cause arguments, learn the SI units and prefixes, run a five-station measurement rally with honest uncertainties, sort quantities into fundamental and derived, scalar and vector, and convert between units."
 whatYouBuild: "A team measurement card: the thickness of one sheet of paper, the mass of one coin, your reaction time, the volume and density of a stone, and a water temperature, each with its unit, the right number of significant figures and an uncertainty. Plus a check-sheet for an honest market scale."
 hours: 2
+trailer: { youtubeId: "7bUVjJWA6Vw", credit: "TED-Ed" }
 status: ai-draft
 publicSample: measurement-and-units
 materials:

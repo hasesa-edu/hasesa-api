@@ -3,6 +3,7 @@ title: The bouncing bottle
 kind: hook
 minutes: 15
 units: [springs-and-hookes-law]
+video: { youtubeId: "qZIl3gDWAic", credit: "CuriosityShow" }
 summary: "Watch a light and a heavy bottle swing on strings and bounce on a spring, then predict what sets the beat of each."
 ---
 ## Watch

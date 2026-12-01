@@ -3,6 +3,7 @@ title: Marble on a rail
 kind: build
 minutes: 40
 units: [work-and-energy, free-fall-and-square-roots, graphs-and-relationships]
+video: { youtubeId: "Hqfg7eDzXt8", credit: "Homemade Science with Bruce Yeany" }
 summary: "Build a curved marble track with a speed trap, measure the marble's speed with phone slow motion from four heights, and compare its kinetic energy with its potential energy."
 ---
 ## Do: build the track (10 minutes)

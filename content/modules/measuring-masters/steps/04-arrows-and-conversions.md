@@ -3,6 +3,7 @@ title: Arrows and conversions
 kind: investigate
 minutes: 20
 units: [measurement-and-units, rearranging-formulas]
+video: { youtubeId: "EUrMI0DIh40", credit: "Bozeman Science" }
 summary: "Walk a route in the yard to feel the difference between distance and displacement, sort quantities into fundamental or derived and scalar or vector, and convert units."
 ---
 ## Do: the vectors walk (8 minutes)

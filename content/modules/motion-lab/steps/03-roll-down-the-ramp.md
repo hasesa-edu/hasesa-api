@@ -3,6 +3,7 @@ title: Roll down the ramp
 kind: build
 minutes: 30
 units: [motion-graphs, graphs-and-relationships, forces-and-motion]
+video: { youtubeId: "AJF2n5RWXKE", credit: "FuseSchool - Global Education" }
 summary: "Build a plank ramp, track a sand-filled bottle second by second as it rolls down, and find its acceleration from a velocity–time graph."
 ---
 ## Do: build the ramp (5 minutes)

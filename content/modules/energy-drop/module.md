@@ -7,6 +7,7 @@ hook: "A mango that drops from the top of the tree gets a big bruise. One that d
 goal: "Measure how the size of a crater depends on the drop height and the mass, calculate potential energy (mgh), measure a marble's speed with phone slow motion to find its kinetic energy (½mv²), and track where the energy goes."
 whatYouBuild: "A crater chart linking crater depth to potential energy for two balls, a marble rail with a speed trap, a graph of speed squared against release height, and an energy account showing where every joule went."
 hours: 2
+trailer: { youtubeId: "dmcevC55K3s", credit: "TED-Ed" }
 status: ai-draft
 publicSample: work-and-energy
 materials:

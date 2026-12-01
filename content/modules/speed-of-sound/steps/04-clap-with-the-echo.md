@@ -3,6 +3,7 @@ title: Clap with the echo
 kind: investigate
 minutes: 30
 units: [sound, frequency-and-period, rearranging-formulas]
+video: { youtubeId: "1wrD4JLgb1c", credit: "vt.physics" }
 summary: "Stand in front of a large wall, clap in rhythm with your own echo, time 20 claps, and calculate the speed of sound from twice the distance to the wall."
 ---
 ## Theory: echoes

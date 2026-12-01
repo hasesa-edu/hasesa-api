@@ -7,6 +7,7 @@ hook: "On building sites all over Addis, a worker on the ground hauls buckets of
 goal: "Build four pulley systems, from one fixed pulley to a four-rope block and tackle, measure the effort and the distances for each, work out the mechanical advantage, velocity ratio and efficiency, and explain why no pulley system is 100% efficient."
 whatYouBuild: "A four-rope block and tackle made from hardware-shop pulley wheels that lifts a 6 kg bucket of sand with a pull of about 2 kg, and a results table comparing four pulley systems."
 hours: 2
+trailer: { youtubeId: "pHKNWcwvbk4", credit: "Omni Calculator" }
 status: ai-draft
 publicSample: simple-machines
 materials:

@@ -3,6 +3,7 @@ title: The ripple tank
 kind: build
 minutes: 30
 units: [waves-and-vibrations, frequency-and-period]
+video: { youtubeId: "8zFWk9vWzoE", credit: "Lascells Science" }
 summary: "Build a ripple tank from a clear tray and a phone torch, watch a cap bob and a wave reflect, then measure the wavelength, frequency and speed of water waves and check v = fλ."
 ---
 ## Do: build the tank (7 minutes)

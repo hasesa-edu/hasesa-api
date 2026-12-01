@@ -3,6 +3,7 @@ title: Design challenge
 kind: build
 minutes: 25
 units: [simple-machines, rearranging-formulas]
+video: { youtubeId: "VjBBhN2B-xU", credit: "Derek Owens" }
 summary: "Use your own measurements to choose the crank length that lifts the bottle with a target effort, predict it on paper, then build and test it."
 ---
 ## The challenge

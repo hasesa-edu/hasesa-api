@@ -3,6 +3,7 @@ title: The bounce
 kind: investigate
 minutes: 25
 units: [frequency-and-period, fair-tests, springs-and-hookes-law]
+video: { youtubeId: "FJBPNJR2QJU", credit: "Physics Demos" }
 summary: "Fair tests on a bouncing spring: time 20 bounces with three different bottles and two pull sizes to find what sets the period."
 ---
 ## Theory: period and fair tests

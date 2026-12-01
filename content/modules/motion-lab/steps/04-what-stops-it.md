@@ -3,6 +3,7 @@ title: What stops it?
 kind: investigate
 minutes: 20
 units: [fair-tests, forces-and-motion, motion-graphs]
+video: { youtubeId: "KPbMpGyV7Ps", credit: "Miacademy & MiaPrep Learning Channel" }
 summary: "Run a fair test: cover the ramp with cloth, sandpaper or sand, and measure how far the bottle rolls across the floor after the ramp."
 ---
 ## The question

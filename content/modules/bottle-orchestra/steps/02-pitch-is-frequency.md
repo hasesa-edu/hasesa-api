@@ -3,6 +3,7 @@ title: Pitch is frequency
 kind: investigate
 minutes: 30
 units: [sound, frequency-and-period, fair-tests]
+video: { youtubeId: "PZVeJ2rh6ts", credit: "RimstarOrg" }
 summary: "Fill six bottles to different levels, measure the tapped and the blown frequency of each with a tuner app, and explain why the two patterns are opposite."
 ---
 ## Do: set up six bottles (8 minutes)

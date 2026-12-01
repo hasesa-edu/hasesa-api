@@ -7,6 +7,7 @@ hook: "Your guide lines up three glass bottles with a little, some and a lot of 
 goal: "Measure the frequency of bottles with different water levels, both tapped and blown, and explain why the patterns are opposite. Then measure loudness and compare the quality of the same note on different instruments, graph frequency against air-column length, and use the graph to tune six bottles to a tizita scale."
 whatYouBuild: "A six-bottle orchestra tuned to the tizita scale, a graph of frequency against air-column length that predicts the water level for any note, and a short tune played as a team."
 hours: 2
+trailer: { youtubeId: "P_MNc92tT_o", credit: "Questacon" }
 status: ai-draft
 publicSample: sound
 materials:

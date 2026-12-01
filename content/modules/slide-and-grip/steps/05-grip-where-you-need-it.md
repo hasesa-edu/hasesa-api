@@ -3,6 +3,7 @@ title: Grip where you need it
 kind: finish
 minutes: 15
 units: [friction]
+video: { youtubeId: "IifQnky2R1U", credit: "Topper TV" }
 summary: "Answer the mystery of the slippery tile, sort everyday friction into useful and harmful, and explain your results to the guide."
 ---
 ## Back to the mystery (5 minutes)

@@ -3,6 +3,7 @@ title: The speeding ticket
 kind: hook
 minutes: 15
 units: [motion-graphs]
+video: { youtubeId: "K9rZQJuOgDk", credit: "FuseSchool - Global Education" }
 summary: "Look at two minibus trips from Addis Ababa to Adama with the same average speed, and predict how a graph could show which driver was speeding."
 ---
 ## Watch

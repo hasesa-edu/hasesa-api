@@ -3,6 +3,7 @@ title: Watts, horsepower and kilowatt-hours
 kind: finish
 minutes: 20
 units: [work-and-energy, energy-and-power]
+video: { youtubeId: "SMPhh8gT_1E", credit: "The Engineering Mindset" }
 summary: "Compare your power with bulbs and horses, work out the energy to climb Entoto in kilowatt-hours, and solve the mystery of who was more powerful."
 ---
 ## Do: other units (8 minutes)

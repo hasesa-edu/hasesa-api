@@ -3,6 +3,7 @@ title: Thunder, bats and scanners
 kind: finish
 minutes: 20
 units: [sound, scientific-notation]
+video: { youtubeId: "0_hd08yYoXY", credit: "Cognito" }
 summary: "Compare your two results with the temperature rule, answer the mystery, and use the speed of sound to find a storm and explain echo-location and ultrasound."
 ---
 ## Do: compare (8 minutes)

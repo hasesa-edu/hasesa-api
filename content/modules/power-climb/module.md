@@ -7,6 +7,7 @@ hook: "Many of Ethiopia's great distance runners train by running up the steep h
 goal: "Measure the work you do climbing stairs (your weight × the height you rise), time yourself walking and going up quickly, calculate your power in watts and horsepower, and compare it with lifting a jerrycan of water by rope."
 whatYouBuild: "A power table for your team: each person's work and power walking and climbing quickly, in watts and horsepower, plus the power of a rope-and-jerrycan lift and how many kilowatt-hours you'd need to climb Entoto."
 hours: 2
+trailer: { youtubeId: "JDaM9gu9PIM", credit: "Sci in 60" }
 status: ai-draft
 publicSample: work-and-energy
 materials:

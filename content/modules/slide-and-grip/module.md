@@ -7,6 +7,7 @@ hook: "Your guide puts a sports shoe on a dry floor tile and pulls it with a lug
 goal: "Measure friction with a luggage scale: the peak pull before a brick moves and the steady pull while it slides, how friction grows with the load, and how grippy different surfaces are, with a number, μ, for each."
 whatYouBuild: "A friction table and a graph of friction force against normal force for bricks on your classroom floor, a grip chart ranking six surfaces from grippiest to most slippery, and advice for staying on your feet in the rainy season."
 hours: 2
+trailer: { youtubeId: "joYnxJNL2UA", credit: "Science Buddies" }
 status: ai-draft
 publicSample: friction
 materials:

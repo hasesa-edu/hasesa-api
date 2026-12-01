@@ -3,6 +3,7 @@ title: The physics timeline
 kind: investigate
 minutes: 20
 units: [physics-and-society, scientific-notation]
+video: { youtubeId: "eGvoYuXvHOc", credit: "BBC Earth Science" }
 summary: "Build a class timeline from Archimedes to Ethiopia's first satellite, and act out how the Sun replaced the Earth at the centre of our picture of the universe."
 ---
 ## Do: the class timeline (8 minutes)

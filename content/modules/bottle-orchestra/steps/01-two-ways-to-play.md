@@ -3,6 +3,7 @@ title: Two ways to play a bottle
 kind: hook
 minutes: 15
 units: [sound, waves-and-vibrations]
+video: { youtubeId: "dRoBujmdDZ4", credit: "Music with Ms. Watson" }
 summary: "Hear three bottles tapped and then blown, notice that the patterns are opposite, and predict why."
 ---
 ## Watch and listen

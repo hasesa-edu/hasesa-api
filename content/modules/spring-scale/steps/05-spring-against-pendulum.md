@@ -3,6 +3,7 @@ title: Spring against pendulum
 kind: finish
 minutes: 15
 units: [springs-and-hookes-law, frequency-and-period]
+video: { youtubeId: "KI_DBywGoT8", credit: "Everest Physics" }
 summary: "Solve the mystery of the bouncing bottle, predict a few springs, and show your scale and results to the guide."
 ---
 ## Back to the mystery (5 minutes)

@@ -3,6 +3,7 @@ title: Two stones
 kind: hook
 minutes: 15
 units: [superposition, waves-and-vibrations]
+video: { youtubeId: "UMkAXvWIRY4", credit: "MIT Physics Instructional Resources Lab" }
 summary: "Watch one set of ripples, then two, spread across the guide's lit tray of water, and predict what happens when waves meet."
 ---
 ## Watch

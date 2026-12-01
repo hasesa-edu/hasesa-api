@@ -3,6 +3,7 @@ title: Load the truck
 kind: finish
 minutes: 15
 units: [simple-machines, rearranging-formulas]
+video: { youtubeId: "nbIbon0Rcvw", credit: "Step by Step Science" }
 summary: "Plan the builders' ramp for the oil drum, solve the mystery of the longer path, and explain your ramp to the guide."
 ---
 ## Predict: plan the builders' ramp (5 minutes)

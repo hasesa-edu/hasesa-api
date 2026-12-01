@@ -3,6 +3,7 @@ title: Back to the well
 kind: finish
 minutes: 15
 units: [simple-machines, energy-and-power]
+video: { youtubeId: "jCk2wMsAW_I", credit: "WaterBuck" }
 summary: "Scale your design up to a real village well, compare work in and work out, solve the mystery, and explain your windlass to the guide."
 ---
 ## Predict: a real village well (5 minutes)

@@ -3,6 +3,7 @@ title: The sagging wire
 kind: build
 minutes: 40
 units: [thermal-expansion, rearranging-formulas, fair-tests]
+video: { youtubeId: "uLS3jTNe4_I", credit: "funlearners" }
 summary: "Build a sag-wire meter that turns a growth too small to see into a drop of several millimetres, measure the expansion of a steel wire, and check it with ΔL = αLΔT."
 ---
 ## Build: the sag-wire meter (12 minutes)

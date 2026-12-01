@@ -7,6 +7,7 @@ hook: "Two children on the shore of Lake Tana throw two stones into the still wa
 goal: "Send pulses and waves along a rope and a slinky, build a ripple tank from a clear tray and a phone torch, measure the wavelength, frequency and speed of water waves and check that v = fλ, watch waves reflect, and find out what happens when two waves meet."
 whatYouBuild: "A working ripple tank: a clear plastic tray of shallow water lit from above, with the wave shadows showing on white paper below, plus a table of wave measurements and a map of the calm and busy lines made by two dippers."
 hours: 2
+trailer: { youtubeId: "yYc7Ul0RJZA", credit: "Arbor Scientific" }
 status: ai-draft
 publicSample: superposition
 materials:

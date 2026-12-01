@@ -3,6 +3,7 @@ title: Who is more powerful?
 kind: hook
 minutes: 15
 units: [work-and-energy]
+video: { youtubeId: "dd7gQawY1Lw", credit: "Brief Physics" }
 summary: "Watch a heavy slow climber and a light quick climber go up the same stairs, then predict who did more work and who had more power."
 ---
 ## Watch

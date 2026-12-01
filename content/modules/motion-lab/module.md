@@ -7,6 +7,7 @@ hook: "Two minibuses leave Addis Ababa for Adama, 100 km away. Both arrive exact
 goal: "Measure your own walks on a 10 m track and a bottle rolling down a ramp, turn the results into position–time and velocity–time graphs, read speed and acceleration from them, and run a fair test of how friction stops a rolling bottle."
 whatYouBuild: "A 10 m motion track and a plank ramp, a set of position–time graphs of your own walks (slow, fast, speeding up, turning back), a velocity–time graph of a rolling bottle with its acceleration worked out, and a friction fair-test table."
 hours: 2
+trailer: { youtubeId: "ZM8ECpBuQYE", credit: "CrashCourse" }
 status: ai-draft
 publicSample: motion-graphs
 materials:

@@ -3,6 +3,7 @@ title: See it, then hear it
 kind: hook
 minutes: 15
 units: [sound]
+video: { youtubeId: "_Y8bxLIJLuU", credit: "Know The Science" }
 summary: "Watch the guide bang a pot at the far end of the field, notice that the sound arrives late, and guess how fast sound travels."
 ---
 ## Watch and listen

@@ -3,6 +3,7 @@ title: Spans, cubits and metres
 kind: investigate
 minutes: 25
 units: [measurement-and-units, scientific-notation]
+video: { youtubeId: "j9ZArIqf3g0", credit: "History of Things" }
 summary: "Measure a desk in sinzir and a rope in kend, see why body units cause arguments, and meet the SI base units and prefixes."
 ---
 ## Do: measure with your body (10 minutes)
