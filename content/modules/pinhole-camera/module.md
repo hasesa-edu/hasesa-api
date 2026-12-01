@@ -3,6 +3,7 @@ title: Pinhole Camera
 tagline: Make a camera with no lens, then use it to measure a tree
 disciplines: [physics, mathematics]
 level: intermediate
+locked: true
 hook: "The guide blacks out a room and makes one tiny hole in the window cover. Slowly, a picture of the street outside appears on the far wall, in colour, moving, and upside down. There's no lens and no screen. Where does the picture come from, and why is it upside down?"
 goal: "Build a pinhole camera, find out how the size of the hole and the length of the camera change the picture, and use similar triangles to measure the height of something tall on the school compound."
 whatYouBuild: "A sliding-tube pinhole camera from card, foil and tracing paper, with a centimetre scale on its screen for measuring images."

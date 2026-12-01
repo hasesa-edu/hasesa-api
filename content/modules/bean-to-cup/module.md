@@ -3,6 +3,7 @@ title: Bean to Cup
 tagline: The chemistry hidden in an Ethiopian coffee ceremony
 disciplines: [chemistry, physics, mathematics]
 level: intermediate
+locked: true
 hook: "Three cups made from the same coffee beans and the same water. One tastes sour, one harsh and bitter, one just right. The only differences are how the beans were roasted, how fine they were ground and how long they brewed. What changed inside the bean, and inside the cup?"
 goal: "Follow coffee from green bean to brew: measure what roasting does to a bean, how grind size, time and temperature control how much dissolves, and how roast changes acidity, then design and justify your own brewing recipe with data."
 whatYouBuild: "A roast series (green to dark) with mass-loss and colour records, a coffee colour scale for measuring brew strength, extraction graphs for fine and coarse grinds, and a written brewing recipe backed by your measurements."

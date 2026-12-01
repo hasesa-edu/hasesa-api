@@ -3,6 +3,7 @@ title: Weather Station
 tagline: Build instruments, collect data, and try to beat a forecast
 disciplines: [physics, mathematics, technology]
 level: intermediate
+locked: true
 hook: "Old farmers can look at the sky, feel the wind and say rain is coming tomorrow, and they're often right. Phones show forecasts made by supercomputers. Could a class of students, with instruments made from bottles and cardboard, predict the weather better than a guess?"
 goal: "Build and calibrate a working weather station (rain gauge, barometer, anemometer, hygrometer and wind vane), collect at least a week of careful data, find patterns in it, and test whether your forecasts beat 'tomorrow will be like today'."
 whatYouBuild: "A school weather station with five home-made instruments on a stand, a shared data log of at least seven days, graphs of every measurement, and a scored forecast record."

@@ -339,8 +339,8 @@ async def test_enrolled_student_opens_steps_and_locked_units_but_not_the_guide(a
     fake_google["tok"] = profile()
     t = await sign_in(api, "tok")
     c = get_content()
-    m = c.modules[0]
-    locked = next(x for x in c.concepts.values() if not x.public)
+    m = next(x for x in c.modules if not x.locked)
+    locked = next(x for x in c.concepts.values() if not x.public and not x.locked)
 
     step = await api.get(f"/v1/modules/{m.id}/steps/{m.steps[1].id}", headers=bearer(t))
     assert step.status_code == 200, step.text

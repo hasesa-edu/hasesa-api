@@ -3,6 +3,7 @@ title: Biogas from Dung
 tagline: Turn cow dung into cooking gas and fertiliser
 disciplines: [biology, chemistry, technology]
 level: intermediate
+locked: true
 hook: "A bucket of cow dung and water, a plastic jerrycan and a balloon. A week ago the balloon was flat. Now it's fat with gas, and when the guide lets a little out through a tube and holds a flame to it, it burns blue. Nobody added any fuel. Where did the gas come from?"
 goal: "Build small digesters from bottles, run a fair test of what makes them produce the most gas, measure and graph the gas every day for two weeks, test what the gas is made of, and find out whether the leftover slurry helps seeds grow."
 whatYouBuild: "Three bottle digesters per team, each with a balloon or a water-displacement gas collector, run as a fair test of food, temperature or dilution; a daily gas log and graphs; a seed test of bio-slurry as fertiliser; and a written recommendation for a household thinking of building a biogas plant."

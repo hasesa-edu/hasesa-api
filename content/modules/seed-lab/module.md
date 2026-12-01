@@ -3,6 +3,7 @@ title: Seed Lab
 tagline: Find out what a seed really needs, and prove it
 disciplines: [biology, mathematics]
 level: beginner
+locked: true
 hook: "Two chickpeas from the same bag, planted on the same day. One becomes a strong green plant; the other never wakes up, or grows tall, pale and floppy. The farmer says it was the soil. Her neighbour says it was the moon. What does a seed really need to grow, and how could you prove it?"
 goal: "Design and run your own fair-test growing experiment over two weeks, measure and graph growth carefully, and use your evidence to answer a real question about what plants need."
 whatYouBuild: "A growing station with labelled pots or germination bags for a fair test of one factor (light, water, salt, temperature, crowding or fertiliser), a two-week growth log, and a scientific poster with your graph and conclusion."

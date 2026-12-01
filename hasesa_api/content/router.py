@@ -17,6 +17,7 @@ from pydantic import BaseModel
 
 from hasesa_api.access import access_level, has_full_access
 from hasesa_api.content.loader import (
+    NOT_IN_PILOT,
     client_problems,
     concept_summary,
     get_content,
@@ -106,6 +107,7 @@ class SearchModule(BaseModel):
     disciplines: list[Discipline]
     level: Level
     hours: float
+    locked: bool
 
 
 class SearchUnit(BaseModel):
@@ -134,6 +136,11 @@ def _require_full(user: User | None) -> None:
         raise HTTPException(status_code=401, detail="Please sign in.", headers={"WWW-Authenticate": "Bearer"})
     if not has_full_access(access_level(user.role, user.paid_until)):
         raise HTTPException(status_code=403, detail="Enrol at the Academy to unlock this.")
+
+
+def _require_open(locked: bool) -> None:
+    if locked:
+        raise HTTPException(status_code=403, detail=NOT_IN_PILOT)
 
 
 # ---------- the full bundle ----------
@@ -212,6 +219,7 @@ async def get_step(module_id: str, step_id: str, user: OptionalUserDep, response
     index = next((i for i, s in enumerate(m.steps) if s.id == step_id), None)
     if index is None:
         raise HTTPException(status_code=404, detail="Step not found.")
+    _require_open(m.locked)
     _require_full(user)
     response.headers["Cache-Control"] = "private, no-store"
     s = m.steps[index]
@@ -221,6 +229,7 @@ async def get_step(module_id: str, step_id: str, user: OptionalUserDep, response
 @router.get("/modules/{module_id}/guide")
 async def get_guide(module_id: str, user: OptionalUserDep, response: Response) -> GuideOut:
     m = _module_or_404(module_id)
+    _require_open(m.locked)
     if user is None or user.role != "guide":
         raise HTTPException(status_code=403, detail="Only guides can see the guide's version.")
     response.headers["Cache-Control"] = "private, no-store"
@@ -241,6 +250,7 @@ async def get_concept(concept_id: str, user: OptionalUserDep, response: Response
     c = get_content().concepts.get(concept_id)
     if c is None:
         raise HTTPException(status_code=404, detail="Concept not found.")
+    _require_open(c.locked)
     if c.public:
         response.headers["Cache-Control"] = PUBLIC_CACHE
     else:
@@ -275,6 +285,7 @@ async def search_index(response: Response) -> SearchIndex:
                 disciplines=m.disciplines,
                 level=m.level,
                 hours=m.hours,
+                locked=m.locked,
             )
             for m in c.modules
         ],

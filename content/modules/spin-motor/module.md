@@ -3,6 +3,7 @@ title: Spin Motor
 tagline: Build an electric motor from a battery, a magnet and a piece of wire
 disciplines: [physics, technology]
 level: intermediate
+locked: true
 hook: "A loop of copper wire sits over a magnet, held up by two paper clips on a single battery. There are no gears, no switch and no hand pushing it, but the loop spins so fast it blurs. What makes it turn?"
 goal: "Build a working electric motor from one battery, a magnet and a coil of wire, make it spin faster, and explain why a current in a magnetic field feels a push."
 whatYouBuild: "A simple DC motor: a coil of enamelled copper wire that spins on two paper-clip supports above a magnet, powered by one 1.5 V D cell."
