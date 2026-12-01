@@ -144,6 +144,18 @@ x
 """
 
 
+PATH = """---
+stages:
+  - id: start
+    title: Start
+    summary: The first stage.
+    modules:
+      - module: demo
+        why: Start here.
+---
+"""
+
+
 def _tree(tmp_path: Path) -> Path:
     root = tmp_path / "content"
     _write(root, "concepts/unit.md", CONCEPT)
@@ -161,6 +173,38 @@ def test_small_tree_loads(tmp_path: Path) -> None:
     assert b.answer == 1500 and b.tolerancePct == 2  # YAML number and default tolerance
 
 
+def test_path_must_list_every_open_module(tmp_path: Path) -> None:
+    root = _tree(tmp_path)
+    _write(root, "path.md", PATH)
+    assert [m.module for s in load_content(root).path for m in s.modules] == ["demo"]
+    _write(
+        root,
+        "path.md",
+        PATH.replace("stages:", "stages:\n  - id: empty\n    title: E\n    summary: E\n    modules: []"),
+    )
+    with pytest.raises(ContentError):
+        load_content(root)
+    _write(root, "modules/other/module.md", MODULE)
+    _write(root, "modules/other/steps/01-start.md", STEP)
+    _write(root, "modules/other/guide.md", "Guide notes")
+    _write(root, "path.md", PATH)
+    with pytest.raises(ContentError) as e:
+        load_content(root)
+    assert "open modules missing from the path: other" in str(e.value)
+
+
+def test_real_path_covers_every_open_module_once() -> None:
+    on_path = [m.module for s in content.path for m in s.modules]
+    assert sorted(on_path) == sorted(m.id for m in content.modules if not m.locked)
+    assert len(on_path) == len(set(on_path))
+
+
+async def test_path_is_public(client) -> None:
+    r = await client.get("/v1/path")
+    assert r.status_code == 200
+    assert r.json()[0]["modules"][0] == {"module": "bottle-rocket", "why": content.path[0].modules[0].why}
+
+
 @pytest.mark.parametrize(
     ("rel", "text", "message"),
     [
@@ -174,6 +218,16 @@ def test_small_tree_loads(tmp_path: Path) -> None:
         ("concepts/unit.md", CONCEPT.replace("answerIndex: 1", "answerIndex: 2"), "answerIndex is past"),
         ("concepts/Bad_Name.md", CONCEPT, "Concept file name must be a lowercase slug"),
         ("modules/demo/module.md", MODULE.replace("level: beginner", "level: easy"), "module.md:\n  level"),
+        ("path.md", PATH.replace("module: demo", "module: nope"), 'unknown module "nope"'),
+        (
+            "path.md",
+            PATH.replace(
+                "      - module: demo\n        why: Start here.\n",
+                "      - module: demo\n        why: Start here.\n      - module: demo\n        why: Again.\n",
+            ),
+            '"demo" is already on the path',
+        ),
+        ("path.md", PATH.replace("why: Start here.", "why: ''"), "path.md:\n  stages.0.modules.0.why"),
     ],
 )
 def test_invalid_content_is_refused(tmp_path: Path, rel: str, text: str, message: str) -> None:

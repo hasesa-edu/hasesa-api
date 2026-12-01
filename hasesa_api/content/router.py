@@ -32,6 +32,7 @@ from hasesa_api.content.models import (
     Level,
     Material,
     ModuleSummary,
+    PathStage,
     SignoffItem,
     Status,
     StepKind,
@@ -152,6 +153,7 @@ def _bundle() -> tuple[bytes, str]:
     data: dict[str, Any] = {
         "modules": [m.model_dump(exclude_none=True) for m in c.modules],
         "concepts": [x.model_dump(exclude_none=True) for x in c.concepts.values()],
+        "path": [s.model_dump() for s in c.path],
     }
     raw = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
     return raw, hashlib.sha256(raw).hexdigest()[:16]
@@ -179,6 +181,13 @@ def _module_or_404(module_id: str):
     if m is None:
         raise HTTPException(status_code=404, detail="Module not found.")
     return m
+
+
+@router.get("/path")
+async def get_path(response: Response) -> list[PathStage]:
+    """The project path: the open modules in the suggested order, in stages."""
+    response.headers["Cache-Control"] = PUBLIC_CACHE
+    return get_content().path
 
 
 @router.get("/modules", response_model_exclude_none=True)

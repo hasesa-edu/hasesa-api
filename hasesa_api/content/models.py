@@ -117,6 +117,25 @@ class ModuleFront(_Model):
     textbookUnit: Annotated[int, Field(ge=1, le=7)] | None = None
 
 
+class PathStep(_Model):
+    module: NonEmpty
+    # One short sentence for the student: what this build adds.
+    why: NonEmpty
+
+
+class PathStage(_Model):
+    id: Annotated[str, Field(pattern=r"^[a-z0-9]+(-[a-z0-9]+)*$")]
+    title: NonEmpty
+    summary: NonEmpty
+    modules: Annotated[list[PathStep], Field(min_length=1)]
+
+
+class PathFront(_Model):
+    """content/path.md: the suggested order of the open modules, project first."""
+
+    stages: Annotated[list[PathStage], Field(min_length=1)]
+
+
 # ---------- loaded content ----------
 
 
