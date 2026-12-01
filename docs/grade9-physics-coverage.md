@@ -40,3 +40,17 @@ classroom trial replaces them.
 
 **Tags removed (not Grade 9 in the new book):** Pressure (air-and-weather, pressure),
 Electrostatics (charge-current-voltage), and the old guessed unit names.
+
+## Modules by main textbook unit
+
+Each open module names the unit it mainly teaches (`textbookUnit`); the Academy page's textbook lookup uses it. Every unit has at least five.
+
+| Unit | Modules | Titles |
+|---|---|---|
+| 1 · Physics and Human Society | 5 | Archimedes' Crown, Camera Obscura, Galileo's Ramp, Measure the Earth, Physics Around Us |
+| 2 · Physical Quantities | 5 | Build a Balance, Card Vernier, Measuring Masters, Old Units, New Units, Sun Clock |
+| 3 · Motion in a Straight Line | 5 | Catapult Range, Drop Timer, Marble Racer, Motion Lab, Taxi Tracker |
+| 4 · Force, Work, Energy and Power | 5 | Bottle Rocket, Power Climb, Slide and Grip, Spring Scale, Energy Drop |
+| 5 · Simple Machines | 5 | Bicycle Gears, Lever Lift, Pulley Power, Ramp and Wedge, Well Windlass |
+| 6 · Mechanical Oscillation and Sound Wave | 6 | Bottle Orchestra, Krar Lab, Pendulum Clock, Speed of Sound, Wave Tank, Rift Valley Shake |
+| 7 · Temperature and Thermometry | 6 | Clay Pot Fridge, Expansion Ring, Keep it Hot, Sun Oven, Make a Thermometer, Better Stove |
