@@ -258,6 +258,19 @@ async def test_search_index_lists_everything_and_nothing_private(client) -> None
 # ---------- the Grade 9 Physics pilot ----------
 
 PILOT = {
+    "pulley-power",
+    "ramp-and-wedge",
+    "well-windlass",
+    "slide-and-grip",
+    "energy-drop",
+    "power-climb",
+    "spring-scale",
+    "wave-tank",
+    "bottle-orchestra",
+    "speed-of-sound",
+    "measuring-masters",
+    "expansion-ring",
+    "physics-around-us",
     "bottle-rocket",
     "motion-lab",
     "thermometer",
