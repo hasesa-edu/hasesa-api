@@ -9,6 +9,7 @@ whatYouBuild: "A 10 m motion track and a plank ramp, a set of position–time gr
 hours: 2
 trailer: { youtubeId: "ZM8ECpBuQYE", credit: "CrashCourse" }
 status: ai-draft
+textbookUnit: 3
 publicSample: motion-graphs
 materials:
   - { item: "Masking tape or coloured electrical tape, and a box of chalk", note: "Stationery and hardware shops. Chalk for marking the track on concrete; tape for indoors or the plank." }

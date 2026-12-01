@@ -9,6 +9,7 @@ whatYouBuild: "A one-string measuring box (a monochord) with hanging water-bottl
 hours: 8
 trailer: { youtubeId: "JaasLPsqmoI", credit: "YaYa Tube ያያ ቲዩብ" }
 status: ai-draft
+textbookUnit: 6
 publicSample: waves-and-vibrations
 materials:
   - { item: "Nylon fishing line in three thicknesses: about 0.3 mm, 0.5 mm and 0.8 mm, one small reel of each", note: "Fishing and sports shops in Merkato, and shops in lake towns such as Bishoftu, Hawassa and Bahir Dar. Music shops that sell krars often sell nylon krar strings too." }

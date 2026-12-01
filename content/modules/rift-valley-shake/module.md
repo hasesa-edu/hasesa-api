@@ -10,6 +10,7 @@ whatYouBuild: "A hand-powered shake table, a set of test frames, and a tower at 
 hours: 10
 trailer: { youtubeId: "RP8KcyCFrFQ", credit: "1101yasuhiro" }
 status: ai-draft
+textbookUnit: 6
 publicSample: earthquakes-and-the-rift
 materials:
   - { item: "Two flat boards about 50 × 40 cm (plywood or MDF), and 6–8 marbles, round pens or short lengths of PVC pipe", note: "For each shake table. Carpenters can cut the boards." }

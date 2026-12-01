@@ -9,6 +9,7 @@ whatYouBuild: "A string-and-cup telephone, and two measurements of the speed of 
 hours: 2
 trailer: { youtubeId: "1kjAkuwYx2M", credit: "Branch Education" }
 status: ai-draft
+textbookUnit: 6
 publicSample: sound
 materials:
   - { item: "Two blocks of hard wood, about 30 × 8 × 3 cm, and a large metal cooking pot with a wooden spoon", note: "Offcuts from any carpenter's workshop (የእንጨት ሥራ ቤት), often free. The pot and spoon from home or the school kitchen." }

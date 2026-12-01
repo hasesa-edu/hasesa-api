@@ -9,6 +9,7 @@ whatYouBuild: "A working windlass made from a broom handle, two chairs and a woo
 hours: 2
 trailer: { youtubeId: "vYoWCn5r3rQ", credit: "funsciencedemos" }
 status: ai-draft
+textbookUnit: 5
 publicSample: simple-machines
 materials:
   - { item: "A broom handle cut to about 60 cm, one per team", note: "Broom and plastics sellers in Merkato sell wooden handles on their own; or cut an old one. About 2.5 cm thick." }

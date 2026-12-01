@@ -9,6 +9,7 @@ whatYouBuild: "A working ripple tank: a clear plastic tray of shallow water lit 
 hours: 2
 trailer: { youtubeId: "yYc7Ul0RJZA", credit: "Arbor Scientific" }
 status: ai-draft
+textbookUnit: 6
 publicSample: superposition
 materials:
   - { item: "A large, shallow, clear plastic tray or storage box, about 40 × 60 cm, 1 per team", note: "Plastic-ware shops in Merkato sell clear under-bed storage boxes and serving trays. A white or light-coloured plastic or enamel tray also works: you then watch the bright lines on its bottom instead of on paper." }

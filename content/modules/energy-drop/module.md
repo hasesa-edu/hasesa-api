@@ -9,6 +9,7 @@ whatYouBuild: "A crater chart linking crater depth to potential energy for two b
 hours: 2
 trailer: { youtubeId: "dmcevC55K3s", credit: "TED-Ed" }
 status: ai-draft
+textbookUnit: 4
 publicSample: work-and-energy
 materials:
   - { item: "Two tennis balls per team: one left empty, one filled with sand", note: "Sports shops in Piassa and Merkato; old, worn ones are fine. The guide cuts a small slit in one, spoons in sand and tapes it shut (see the guide's notes)." }

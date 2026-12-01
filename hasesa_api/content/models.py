@@ -112,6 +112,9 @@ class ModuleFront(_Model):
     # Shown in the catalogue but not open yet (the Grade 9 Physics pilot): the
     # overview stays public, while steps, guide notes and enrolment are refused.
     locked: bool = False
+    # The Grade 9 Physics textbook unit (1-7) this module mainly teaches. The
+    # Academy page lists modules under it; it must match one of the module's tags.
+    textbookUnit: Annotated[int, Field(ge=1, le=7)] | None = None
 
 
 # ---------- loaded content ----------
@@ -191,6 +194,7 @@ class ModuleSummary(BaseModel):
     publicSample: SampleRef
     featured: bool
     locked: bool
+    textbookUnit: int | None = None
 
 
 class ConceptSummary(BaseModel):

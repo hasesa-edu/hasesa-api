@@ -281,6 +281,7 @@ def summarize(m: Module, content: Content) -> ModuleSummary:
         publicSample=SampleRef(id=sample.id, title=sample.title),
         featured=m.featured,
         locked=m.locked,
+        textbookUnit=m.textbookUnit,
     )
 
 

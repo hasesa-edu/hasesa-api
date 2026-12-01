@@ -9,6 +9,7 @@ whatYouBuild: "A tabletop catapult made from wooden slats (or a strong cardboard
 hours: 8
 trailer: { youtubeId: "EgSDZD219N4", credit: "Expulsion Science" }
 status: ai-draft
+textbookUnit: 3
 publicSample: forces-and-motion
 materials:
   - { item: "Wooden slats or offcuts, about 2 × 4 cm thick and 30–50 cm long, 6–8 per team", note: "Carpentry workshops in every neighbourhood give away or sell offcuts cheaply. A strong cardboard box (from any shop) works as a frame instead." }

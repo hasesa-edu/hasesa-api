@@ -9,6 +9,7 @@ whatYouBuild: "A team measurement card: the thickness of one sheet of paper, the
 hours: 2
 trailer: { youtubeId: "7bUVjJWA6Vw", credit: "TED-Ed" }
 status: ai-draft
+textbookUnit: 2
 publicSample: measurement-and-units
 materials:
   - { item: "A digital kitchen scale (to 1 g, up to 2–5 kg), 1 per station or 2 for the class", note: "Kitchenware shops in Merkato or supermarkets. Check it against a sealed 1 kg packet of sugar or flour before the session." }

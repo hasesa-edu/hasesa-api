@@ -9,6 +9,7 @@ whatYouBuild: "A rocket stove from a 4–5 L oil tin and food cans, with an L-sh
 hours: 10
 trailer: { youtubeId: "kW9ttlw6G2A", credit: "nature video" }
 status: ai-draft
+textbookUnit: 7
 publicSample: heat-transfer
 materials:
   - { item: "Empty 4–5 L cooking-oil tins, 1 per team plus 2 spares", note: "Ask restaurants, shops and neighbours, or buy at Minalesh Tera (the recycling market in Merkato). Oil tins are better than paint tins; a paint tin must be completely empty and burnt out by the guide before use." }

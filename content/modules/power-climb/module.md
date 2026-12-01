@@ -9,6 +9,7 @@ whatYouBuild: "A power table for your team: each person's work and power walking
 hours: 2
 trailer: { youtubeId: "JDaM9gu9PIM", credit: "Sci in 60" }
 status: ai-draft
+textbookUnit: 4
 publicSample: work-and-energy
 materials:
   - { item: "A flight of school stairs with at least 10 steps, dry and with a handrail", note: "Already at school. The guide chooses a staircase that can be kept clear of other students for the session." }

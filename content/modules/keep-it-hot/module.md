@@ -9,6 +9,7 @@ whatYouBuild: "An insulated cup wrapped in materials your team chooses (cloth, n
 hours: 2
 trailer: { youtubeId: "Yg8kXf_HKtU", credit: "Teach Engineering" }
 status: ai-draft
+textbookUnit: 7
 publicSample: heat-transfer
 materials:
   - { item: "Identical cups, 2 per team plus 4 for demonstrations: clean food tins (about 400 mL) or identical thick plastic cups", note: "Ask a café or a household for empty tins; tape over any sharp rim." }

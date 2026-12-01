@@ -9,6 +9,7 @@ whatYouBuild: "A station card that matches seven everyday objects to the branche
 hours: 2
 trailer: { youtubeId: "vvzdtbfzj40", credit: "Miacademy & MiaPrep Learning Channel" }
 status: ai-draft
+textbookUnit: 1
 publicSample: physics-and-society
 materials:
   - { item: "Station objects, one per table: a mitad (an old clay or electric one) or a photo of one, a mobile phone, a bicycle (or a bicycle wheel), a small radio, a pair of glasses, a water pump (a bicycle pump or a large syringe works), and a sunny window with a glass of water or a CD", note: "Borrow from home or school. A photo card is fine for anything too big to bring." }

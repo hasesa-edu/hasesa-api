@@ -9,6 +9,7 @@ whatYouBuild: "A shadow plot of a day on the ground, an equatorial sundial made 
 hours: 10
 trailer: { youtubeId: "oiYZKTpRr8o", credit: "California Academy of Sciences" }
 status: ai-draft
+textbookUnit: 2
 publicSample: fair-tests
 materials:
   - { item: "A straight stick exactly 1.00 m long, one per team (the gnomon)", note: "A broom handle or wooden dowel cut to length at a timber yard or carpenter's shop, or a 1 m length of 20–25 mm PVC pipe from a plumbing shop. A bottle cap or bead taped on top makes the shadow tip easier to see." }
