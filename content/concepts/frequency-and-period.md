@@ -4,7 +4,7 @@ summary: How often something repeats (frequency) and how long one repeat takes (
 status: ai-draft
 public: false
 curriculum:
-  - { subject: physics, grade: 9, unit: "Waves and sound" }
+  - { subject: physics, grade: 9, unit: "Mechanical Oscillation and Sound Wave", code: "6.1–6.2, 6.6" }
   - { subject: physics, grade: 11, unit: "Oscillations and simple harmonic motion" }
 problems:
   - id: hz-meaning

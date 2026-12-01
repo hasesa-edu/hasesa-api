@@ -4,7 +4,7 @@ summary: How far a dropped object falls in a given time, and how to turn a fall 
 status: ai-draft
 public: false
 curriculum:
-  - { subject: physics, grade: 9, unit: "Motion in one dimension" }
+  - { subject: physics, grade: 9, unit: "Motion in a Straight Line", code: "3.4–3.6" }
   - { subject: mathematics, grade: 9, unit: "Real numbers: radicals and square roots" }
 problems:
   - id: ruler-20cm

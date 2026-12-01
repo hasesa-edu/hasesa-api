@@ -4,7 +4,7 @@ summary: A wave carries energy from place to place without carrying the stuff it
 status: ai-draft
 public: true
 curriculum:
-  - { subject: physics, grade: 9, unit: "Waves and sound" }
+  - { subject: physics, grade: 9, unit: "Mechanical Oscillation and Sound Wave", code: "6.1, 6.3" }
   - { subject: physics, grade: 11, unit: "Mechanical waves" }
 problems:
   - id: wave-carries

@@ -4,7 +4,6 @@ summary: Force spread over an area, why squeezed air can launch a rocket, and wh
 status: ai-draft
 public: false
 curriculum:
-  - { subject: physics, grade: 9, unit: "Pressure" }
   - { subject: physics, grade: 10, unit: "Pressure in fluids" }
 problems:
   - id: pressure-from-force

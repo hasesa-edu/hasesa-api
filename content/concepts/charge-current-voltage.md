@@ -5,7 +5,6 @@ status: ai-draft
 public: false
 curriculum:
   - { subject: physics, grade: 10, unit: "Current electricity" }
-  - { subject: physics, grade: 9, unit: "Electrostatics" }
 problems:
   - id: current-is
     type: mcq

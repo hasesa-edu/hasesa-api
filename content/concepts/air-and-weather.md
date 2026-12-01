@@ -4,7 +4,7 @@ summary: The ocean of air above us, how to measure rain, wind, pressure and humi
 status: ai-draft
 public: true
 curriculum:
-  - { subject: physics, grade: 9, unit: "Pressure" }
+  - { subject: physics, grade: 9, unit: "Physical Quantities", code: "2.2" }
   - { subject: physics, grade: 10, unit: "Heat and the atmosphere" }
   - { subject: mathematics, grade: 9, unit: "Statistics: collecting and presenting data" }
 problems:

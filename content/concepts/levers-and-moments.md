@@ -4,8 +4,8 @@ summary: Why a long plank lets a child lift an adult, and the simple rule that b
 status: ai-draft
 public: true
 curriculum:
-  - { subject: physics, grade: 9, unit: "Force and motion" }
-  - { subject: physics, grade: 10, unit: "Work, energy and power" }
+  - { subject: physics, grade: 9, unit: "Simple Machines", code: "5.1–5.5" }
+  - { subject: physics, grade: 9, unit: "Force, Work, Energy and Power", code: "4.4" }
 problems:
   - id: moment-calc
     type: numeric

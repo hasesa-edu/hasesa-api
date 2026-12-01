@@ -4,7 +4,7 @@ summary: How much mass is packed into each millilitre, and why it gives fakers a
 status: ai-draft
 public: true
 curriculum:
-  - { subject: physics, grade: 9, unit: "Physical quantities and measurement" }
+  - { subject: physics, grade: 9, unit: "Physical Quantities", code: "2.3" }
   - { subject: chemistry, grade: 9, unit: "Measurements and scientific methods" }
 problems:
   - id: honey-density

@@ -4,7 +4,7 @@ summary: Why evaporating water takes heat away, what makes it evaporate faster, 
 status: ai-draft
 public: false
 curriculum:
-  - { subject: physics, grade: 9, unit: "Heat and temperature" }
+  - { subject: physics, grade: 9, unit: "Temperature and Thermometry", code: "7.3" }
   - { subject: physics, grade: 10, unit: "Thermal energy and its transfer" }
   - { subject: physics, grade: 10, unit: "Heat and the atmosphere" }
 problems:
