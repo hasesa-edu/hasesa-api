@@ -3,6 +3,7 @@ title: The washer gate
 kind: hook
 minutes: 15
 units: [thermal-expansion]
+video: { youtubeId: "QNoE5IoRheQ", credit: "North Carolina School of Science and Mathematics" }
 summary: "Watch a steel washer pass between two nails, then get stuck after the guide heats it, and predict why."
 ---
 ## Watch

@@ -7,6 +7,7 @@ hook: "Two builders need to load a 200 kg oil drum onto an Isuzu truck. Nobody c
 goal: "Measure the pull needed to move a load up a plank at three slopes and straight up, compare the work done each way, work out the velocity ratio, mechanical advantage and efficiency of a ramp, and find the same ramp idea in wedges and screws."
 whatYouBuild: "A plank ramp you can set to three slopes, a results table and graph of effort against slope, and a paper model that shows a screw is a ramp wrapped round a rod."
 hours: 2
+trailer: { youtubeId: "WJecWH3cKLY", credit: "Khan Academy India - English" }
 status: ai-draft
 publicSample: simple-machines
 materials:

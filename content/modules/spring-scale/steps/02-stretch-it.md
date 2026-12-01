@@ -3,6 +3,7 @@ title: Stretch it
 kind: investigate
 minutes: 35
 units: [springs-and-hookes-law, forces-and-motion, graphs-and-relationships]
+video: { youtubeId: "TErGfzmPIho", credit: "AMALearning" }
 summary: "Add water to a hanging bottle 250 mL at a time, measure how far the spring stretches, find Hooke's law and the spring constant, then stretch a pen spring past its elastic limit."
 ---
 ## Do: set up (5 minutes)

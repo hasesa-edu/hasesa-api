@@ -3,6 +3,7 @@ title: A question from our neighbourhood
 kind: finish
 minutes: 20
 units: [physics-and-society]
+video: { youtubeId: "uGKbVm0-cQ8", credit: "Mike Cammilleri" }
 summary: "Each team chooses something in their own neighbourhood, asks a physics question about it, and presents the question, its branch and a measurement that could help answer it."
 ---
 ## Do: plan your question (8 minutes)

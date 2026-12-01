@@ -3,6 +3,7 @@ title: Build a bottle thermometer
 kind: build
 minutes: 35
 units: [thermometry, heat-transfer]
+video: { youtubeId: "EbrVwQpgEmc", credit: "FullTimeKid" }
 summary: "See air, liquids and solids expand when they warm up, then build a working thermometer from a bottle, coloured water, alcohol and a clear straw."
 ---
 ## Watch: things grow when they warm (5 minutes)

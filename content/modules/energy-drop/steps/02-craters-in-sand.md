@@ -3,6 +3,7 @@ title: Craters in sand
 kind: investigate
 minutes: 35
 units: [work-and-energy, fair-tests, graphs-and-relationships]
+video: { youtubeId: "hAsChvueRCI", credit: "Launchpad Learning" }
 summary: "Drop a heavy and a light ball from five heights into sand, measure each crater's depth, and work out the potential energy of each drop."
 ---
 ## Do: set up (5 minutes)

@@ -3,6 +3,7 @@ title: Solids grow
 kind: investigate
 minutes: 25
 units: [thermal-expansion, heat-transfer]
+video: { youtubeId: "82FPQ6z8vcE", credit: "Physics Demos" }
 summary: "Loosen a stuck jar lid with hot water, read why solids expand, and make a foil-and-paper strip that bends when warmed."
 ---
 ## Do: the stuck lid (5 minutes)

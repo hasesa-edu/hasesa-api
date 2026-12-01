@@ -7,6 +7,7 @@ hook: "Your guide puts a thermometer into a pot of water on a stove and waits. T
 goal: "Find out why your skin is a poor thermometer, build a liquid thermometer from a bottle and a straw, give it a scale using fixed points and a reference thermometer, test it, and use the Celsius, Fahrenheit and Kelvin scales to explain the 93 °C mystery."
 whatYouBuild: "A working bottle thermometer: a small glass bottle of coloured water and alcohol with a clear straw sealed in clay, with a scale in °C that you made yourself, plus a graph that turns the height of the liquid into a temperature."
 hours: 2
+trailer: { youtubeId: "2DMqlIragw4", credit: "Royal Society of Chemistry" }
 status: ai-draft
 publicSample: thermometry
 materials:

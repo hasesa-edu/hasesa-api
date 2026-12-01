@@ -3,6 +3,7 @@ title: Wedges and screws
 kind: build
 minutes: 25
 units: [simple-machines]
+video: { youtubeId: "GoH8hf-_Dao", credit: "Mr. T's STEM" }
 summary: "Find the ramp hidden in an axe, a door wedge and a maresha plough, make a paper screw, and work out the velocity ratio of a wedge and a screw."
 ---
 ## Theory: ramps that move, ramps that turn

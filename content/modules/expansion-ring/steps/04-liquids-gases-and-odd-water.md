@@ -3,6 +3,7 @@ title: Liquids, gases and odd water
 kind: investigate
 minutes: 20
 units: [thermal-expansion, thermometry]
+video: { youtubeId: "UukRgqzk-KE", credit: "TED-Ed" }
 summary: "Watch a balloon grow on a warmed bottle and coloured water climb a straw, put solids, liquids and gases in order, and meet water's strange behaviour near 4 °C."
 ---
 ## Do: a gas and a liquid (10 minutes)

@@ -3,6 +3,7 @@ title: Where did the energy go?
 kind: finish
 minutes: 30
 units: [work-and-energy, forces-and-motion]
+video: { youtubeId: "Um04eHOqGlM", credit: "FuseSchool - Global Education" }
 summary: "Do the energy accounts for the marble and the falling ball, work out the force the sand uses to stop the ball, and solve the mango mystery."
 ---
 ## Theory: where energy goes (5 minutes)

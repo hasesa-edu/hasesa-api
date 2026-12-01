@@ -3,6 +3,7 @@ title: Give it a scale
 kind: investigate
 minutes: 35
 units: [thermometry, graphs-and-relationships, fair-tests]
+video: { youtubeId: "Q4-Je50CVNs", credit: "vt.physics" }
 summary: "Mark your thermometer in ice water and warm water, draw a straight-line graph, turn it into a scale, and test it on a mystery sample against a reference thermometer."
 ---
 ## Theory: fixed points

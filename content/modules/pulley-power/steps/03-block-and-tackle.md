@@ -3,6 +3,7 @@ title: Block and tackle
 kind: build
 minutes: 40
 units: [simple-machines, fair-tests]
+video: { youtubeId: "UBQA_i45bco", credit: "Class with isack" }
 summary: "Build a 2-rope and a 4-rope block and tackle, measure the effort and the distances, and work out the MA, VR and efficiency of every system."
 ---
 ## Theory: efficiency

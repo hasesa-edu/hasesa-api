@@ -7,6 +7,7 @@ hook: "Your guide puts a mobile phone, an injera mitad, a bicycle, a pair of gla
 goal: "Find out what physics is and how physicists work, sort everyday Ethiopian technology into the branches of physics, link physics to other fields and jobs, build a model stela to discover why tall stones stay standing, see how ideas about the universe changed over time, and pose a physics question about your own neighbourhood."
 whatYouBuild: "A station card that matches seven everyday objects to the branches of physics, a cardboard model stela that you make stable with coins, a class timeline of physics from Archimedes to Ethiopia's first satellite, and a team poster with a physics question from your neighbourhood."
 hours: 2
+trailer: { youtubeId: "vvzdtbfzj40", credit: "Miacademy & MiaPrep Learning Channel" }
 status: ai-draft
 publicSample: physics-and-society
 materials:

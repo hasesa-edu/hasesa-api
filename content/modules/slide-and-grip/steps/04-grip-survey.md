@@ -3,6 +3,7 @@ title: Grip survey
 kind: investigate
 minutes: 25
 units: [friction, fair-tests]
+video: { youtubeId: "JkkoyDkgqSw", credit: "Candace Bacon" }
 summary: "Run a fair test of one loaded shoe on six surfaces, from dry tile to soapy tile, and rank them by their coefficient of friction."
 ---
 ## Plan a fair test (5 minutes)

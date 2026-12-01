@@ -7,6 +7,7 @@ hook: "Your guide slides a steel washer through a narrow gap between two nails. 
 goal: "See that solids, liquids and gases expand when they warm, make a bimetallic strip bend, measure the tiny growth of a steel wire with a sag 'amplifier', calculate expansion with ΔL = αLΔT, and explain why rails, bridges, pavements and power lines are built with room to grow."
 whatYouBuild: "A sag-wire expansion meter: a steel wire stretched between two nails on a board, with a weight in the middle that drops a few millimetres when the wire is warmed. Plus a foil-and-paper bimetallic strip and your own calculations for the Addis–Djibouti railway and a power line in Afar."
 hours: 2
+trailer: { youtubeId: "hdd3INceCBU", credit: "STRICTLY LOGICAL" }
 status: ai-draft
 publicSample: thermal-expansion
 materials:

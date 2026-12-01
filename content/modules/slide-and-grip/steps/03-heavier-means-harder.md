@@ -3,6 +3,7 @@ title: Heavier means harder?
 kind: investigate
 minutes: 35
 units: [friction, graphs-and-relationships, fair-tests]
+video: { youtubeId: "cUgPcoQZDsQ", credit: "Professor Brei" }
 summary: "Drag 1, 2 and 3 bricks over the same floor, plot friction against normal force, and find the coefficient of friction from the gradient."
 ---
 ## Do: add the load (15 minutes)

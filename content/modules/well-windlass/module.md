@@ -7,6 +7,7 @@ hook: "In many Ethiopian villages, water comes up from a hand-dug well on a rope
 goal: "Build a wheel-and-axle windlass, measure its velocity ratio, mechanical advantage and efficiency for different crank lengths, then use your results to design a crank that lifts a 2 L bottle with exactly the effort you choose."
 whatYouBuild: "A working windlass made from a broom handle, two chairs and a wooden crank arm, that lifts a 2 L bottle of water from a well 80 cm deep with a pull of about a third of a kilogram, set by your own design."
 hours: 2
+trailer: { youtubeId: "vYoWCn5r3rQ", credit: "funsciencedemos" }
 status: ai-draft
 publicSample: simple-machines
 materials:

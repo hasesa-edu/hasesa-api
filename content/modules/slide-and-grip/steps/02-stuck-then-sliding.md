@@ -3,6 +3,7 @@ title: Stuck, then sliding
 kind: investigate
 minutes: 30
 units: [friction, forces-and-motion, fair-tests]
+video: { youtubeId: "ej1Y4wx0F3g", credit: "Vernier Science Education" }
 summary: "Pull a brick slowly with a luggage scale and measure two forces: the peak pull just before it moves, and the steady pull that keeps it sliding."
 ---
 ## Do: weigh your brick (5 minutes)

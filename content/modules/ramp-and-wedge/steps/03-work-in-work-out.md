@@ -3,6 +3,7 @@ title: Work in, work out
 kind: investigate
 minutes: 25
 units: [simple-machines, graphs-and-relationships, energy-and-power]
+video: { youtubeId: "ZAfe-kpN_GM", credit: "INTEGRAL PHYSICS" }
 summary: "Compare the work done along the ramp with the work done lifting straight up, graph effort against slope, and test a sliding load."
 ---
 ## Theory: work

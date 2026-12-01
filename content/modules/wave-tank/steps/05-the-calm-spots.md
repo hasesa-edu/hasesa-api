@@ -3,6 +3,7 @@ title: The calm spots
 kind: finish
 minutes: 15
 units: [superposition, waves-and-vibrations]
+video: { youtubeId: "Z_0QhzvxbLY", credit: "Smart Culture Education" }
 summary: "Solve the mystery of the calm spots on Lake Tana, answer a few wave questions, and show your tank and results to the guide."
 ---
 ## Back to the mystery (5 minutes)

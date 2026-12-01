@@ -3,6 +3,7 @@ title: Tune the orchestra
 kind: build
 minutes: 35
 units: [graphs-and-relationships, frequency-and-period, sound]
+video: { youtubeId: "fKeQxqxVVgk", credit: "Doc Schuster" }
 summary: "Graph blown frequency against air-column length, use the graph to predict the water level for each note of a tizita scale, then tune six bottles with the tuner app."
 ---
 ## Theory: graphs

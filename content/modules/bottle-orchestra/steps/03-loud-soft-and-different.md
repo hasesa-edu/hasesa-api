@@ -3,6 +3,7 @@ title: Loud, soft and different
 kind: investigate
 minutes: 20
 units: [sound, waves-and-vibrations, resonance]
+video: { youtubeId: "hgxPmi9AxVY", credit: "william o'hara" }
 summary: "Use a decibel meter to show that blowing harder changes loudness but not pitch, then compare the wave shapes of the same note on a bottle, a washint and a krar."
 ---
 ## Theory: loudness and amplitude

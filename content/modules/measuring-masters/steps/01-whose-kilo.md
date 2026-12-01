@@ -3,6 +3,7 @@ title: Whose kilo?
 kind: hook
 minutes: 15
 units: [measurement-and-units]
+video: { youtubeId: "Oo0jm1PPRuo", credit: "Veritasium" }
 summary: "Weigh two bags of coffee that are both sold as \"1 kilo\", and ask who decides what a kilogram is."
 ---
 ## Watch

@@ -3,6 +3,7 @@ title: The slippery tile
 kind: hook
 minutes: 15
 units: [friction, forces-and-motion]
+video: { youtubeId: "i8GpXLTSpow", credit: "Next Generation Science" }
 summary: "Watch a shoe grip a dry tile and skid on a wet one, then predict what decides how hard you must pull to make something slide."
 ---
 ## Watch

@@ -3,6 +3,7 @@ title: What does sound travel through?
 kind: investigate
 minutes: 20
 units: [sound, waves-and-vibrations]
+video: { youtubeId: "hYF17t_dj78", credit: "Science & Math Education Videos for All" }
 summary: "Build a string-and-cup telephone, listen through a desk, and find out why sound needs a medium to travel through."
 ---
 ## Theory: how sound travels

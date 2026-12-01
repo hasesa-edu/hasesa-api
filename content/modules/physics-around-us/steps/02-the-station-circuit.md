@@ -3,6 +3,7 @@ title: The station circuit
 kind: investigate
 minutes: 35
 units: [physics-and-society, heat-transfer]
+video: { youtubeId: "rZXRvYqm__4", credit: "Clever Tide" }
 summary: "Visit seven everyday objects, decide which branches of physics explain each one, and find the other fields and jobs that use the same physics."
 ---
 ## Theory: what physics is, and its branches

@@ -3,6 +3,7 @@ title: One hand, one bucket
 kind: hook
 minutes: 15
 units: [simple-machines]
+video: { youtubeId: "ZPPla2Fni6M", credit: "Lumina Learning" }
 summary: "Watch a 6 kg bucket of sand go from a hard two-handed pull to an easy one-handed pull, learn the rope rules, and predict how pulleys help."
 ---
 ## Safety: the rope rules

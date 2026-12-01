@@ -3,6 +3,7 @@ title: Up the ramp
 kind: investigate
 minutes: 40
 units: [simple-machines, fair-tests]
+video: { youtubeId: "Pnf-viuevcA", credit: "Step by Step Science" }
 summary: "Measure the pull needed to move a loaded toy truck up a plank at three slopes and straight up, and work out the MA, VR and efficiency of each ramp."
 ---
 ## Do: set up (10 minutes)

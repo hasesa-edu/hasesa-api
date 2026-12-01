@@ -7,6 +7,7 @@ hook: "Your guide hangs two 500 mL bottles side by side on strings. One is full 
 goal: "Measure how a spring stretches as you add known weights of water, find the rule (Hooke's law) and the spring's stiffness from a graph, find where the rule breaks, build and calibrate a spring scale that reads in newtons, and run a fair test of what sets the beat of a bouncing spring."
 whatYouBuild: "A working spring scale: a hardware-shop spring hanging in front of a card scale marked in newtons, with a straw pointer, that weighs packets of salt and sugar to within about 0.3 N. Plus a force–extension graph and a table of bounce times."
 hours: 2
+trailer: { youtubeId: "ZG2XJut8TeU", credit: "FuseSchool - Global Education" }
 status: ai-draft
 publicSample: springs-and-hookes-law
 materials:

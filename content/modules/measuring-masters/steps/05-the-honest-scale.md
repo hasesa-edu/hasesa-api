@@ -3,6 +3,7 @@ title: The honest scale
 kind: finish
 minutes: 15
 units: [measurement-and-units]
+video: { youtubeId: "m-fFRLWBzm8", credit: "Verge Science" }
 summary: "Solve the mystery of the light coffee bag, finish your measurement card, and write a check-sheet anyone could use to test a market scale."
 ---
 ## Back to the mystery (5 minutes)

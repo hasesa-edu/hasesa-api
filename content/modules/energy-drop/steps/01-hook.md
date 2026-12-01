@@ -3,6 +3,7 @@ title: The falling mango
 kind: hook
 minutes: 15
 units: [work-and-energy]
+video: { youtubeId: "tw0HKo3S4Ro", credit: "Mr Chalk's Revision Tips" }
 summary: "Watch balls dig craters in a basin of sand from different heights, then predict what a falling object carries that makes the dent."
 ---
 ## Watch

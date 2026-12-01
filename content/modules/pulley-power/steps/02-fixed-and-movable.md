@@ -3,6 +3,7 @@ title: Fixed and movable
 kind: investigate
 minutes: 35
 units: [simple-machines, forces-and-motion, fair-tests]
+video: { youtubeId: "BJ9MELhhW6U", credit: "Step by Step Science" }
 summary: "Measure the effort and the distances for one fixed pulley and one movable pulley, and meet mechanical advantage and velocity ratio."
 ---
 ## Do: weigh the load (5 minutes)

@@ -3,6 +3,7 @@ title: Stair race against the clock
 kind: investigate
 minutes: 35
 units: [work-and-energy, fair-tests]
+video: { youtubeId: "yFJiqB2GvmU", credit: "Learnwithalison" }
 summary: "Time each climber walking and going up quickly, one at a time, and calculate everyone's power in watts."
 ---
 ## Safety first

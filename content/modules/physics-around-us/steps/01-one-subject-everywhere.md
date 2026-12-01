@@ -3,6 +3,7 @@ title: One subject, everywhere?
 kind: hook
 minutes: 15
 units: [physics-and-society]
+video: { youtubeId: "dLp9Vr7J7R8", credit: "SUM - Research, Innovation and Creativity at CUNY" }
 summary: "Meet a phone, a mitad, a bicycle, a pair of glasses and a model Axum stela, and wonder how one subject could explain them all."
 ---
 ## Watch

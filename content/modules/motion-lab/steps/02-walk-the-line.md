@@ -3,6 +3,7 @@ title: Walk the line
 kind: investigate
 minutes: 35
 units: [motion-graphs, graphs-and-relationships]
+video: { youtubeId: "TG2Y2MDx-zE", credit: "FuseSchool - Global Education" }
 summary: "Mark a 10 m track, record four walks second by second with a metronome and bottle caps, and turn them into position–time graphs."
 ---
 ## Safety first

@@ -3,6 +3,7 @@ title: Measure it
 kind: investigate
 minutes: 40
 units: [simple-machines, fair-tests]
+video: { youtubeId: "qvwczLJRLj0", credit: "ReignEDU" }
 summary: "Find the axle's working radius by counting turns, then measure the effort, MA, VR and efficiency of your windlass at three crank lengths."
 ---
 ## Do: the axle's working radius (8 minutes)

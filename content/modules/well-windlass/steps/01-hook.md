@@ -3,6 +3,7 @@ title: Water from the well
 kind: hook
 minutes: 15
 units: [simple-machines]
+video: { youtubeId: "Dh_B8clKO_c", credit: "What is Your Hobby?" }
 summary: "Watch a 2 L bottle of water rise from a model well at the push of one finger, learn the windlass rules, and predict how the crank helps."
 ---
 ## Watch

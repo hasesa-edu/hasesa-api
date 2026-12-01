@@ -3,6 +3,7 @@ title: Onto the Isuzu
 kind: hook
 minutes: 15
 units: [simple-machines]
+video: { youtubeId: "5c4J_PW9wsg", credit: "funsciencedemos" }
 summary: "Watch a loaded toy truck go up a plank with half the pull it takes to lift it, learn the ramp rules, and predict what a ramp really saves."
 ---
 ## Watch

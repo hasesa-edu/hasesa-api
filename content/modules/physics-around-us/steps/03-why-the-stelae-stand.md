@@ -3,6 +3,7 @@ title: Why the stelae stand
 kind: build
 minutes: 30
 units: [physics-and-society, structures-and-forces, levers-and-moments, fair-tests]
+video: { youtubeId: "Oe1L34hvHzw", credit: "Physics Rox by Ms Hoo" }
 summary: "Build a cardboard model stela, find its centre of mass by balancing it, and test how coins at the bottom or the top change how far it can tilt before it falls."
 ---
 ## Build: a model stela (8 minutes)

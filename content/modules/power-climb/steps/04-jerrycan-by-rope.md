@@ -3,6 +3,7 @@ title: Jerrycan by rope
 kind: investigate
 minutes: 25
 units: [work-and-energy, forces-and-motion]
+video: { youtubeId: "VNKpQucZWgg", credit: "Step by Step Science" }
 summary: "Use a luggage scale to measure the pull needed to lift a jerrycan of water, then lift it up by rope and calculate the work and power."
 ---
 ## Do: how hard is the pull? (8 minutes)

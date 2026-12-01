@@ -3,6 +3,7 @@ title: Bottle concert
 kind: finish
 minutes: 20
 units: [sound, frequency-and-period]
+video: { youtubeId: "6D5X0YDGGnU", credit: "New York Hall Of Science" }
 summary: "Play a short tizita tune as a team, answer the mystery of the opposite patterns, and explain your orchestra to the guide."
 ---
 ## Do: rehearse and play (10 minutes)

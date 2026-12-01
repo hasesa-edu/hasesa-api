@@ -3,6 +3,7 @@ title: Room to grow
 kind: finish
 minutes: 20
 units: [thermal-expansion]
+video: { youtubeId: "zqmOSMAtadc", credit: "Practical Engineering" }
 summary: "Calculate the expansion of a railway rail, a power line in Afar and a pavement slab, solve the washer mystery, and explain your findings to the guide."
 ---
 ## Do: engineers' calculations (10 minutes)

@@ -3,6 +3,7 @@ title: Graph stories
 kind: finish
 minutes: 20
 units: [motion-graphs]
+video: { youtubeId: "lrHAnr9cYdQ", credit: "FuseSchool - Global Education" }
 summary: "Walk a secret position–time graph on the track so other teams can guess it, then use what you learned to solve the minibus mystery."
 ---
 ## Do: walk the graph (10 minutes)
