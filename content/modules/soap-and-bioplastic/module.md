@@ -3,6 +3,7 @@ title: Soap & Bioplastic
 tagline: Turn market oil and starch into soap and plastic
 disciplines: [chemistry, technology, mathematics]
 level: advanced
+locked: true
 hook: "Soap and plastic come from factories, don't they? Your guide holds up a bar of soap made from cooking oil, and a clear, bendy sheet of plastic made from potato starch, both made in this room from things bought at the market. How do oil and starch turn into something completely different?"
 goal: "Make a bioplastic from starch and find how a plasticiser changes it, calculate the exact amount of lye for a soap recipe, make a cold-process soap safely with your guide, and test both products with measurements: strength, flexibility, pH, lather and how fast they break down."
 whatYouBuild: "A set of starch bioplastic films with different amounts of glycerol, tested for strength, flexibility and biodegradation, and a batch of cured bar soap made from your own calculated recipe, tested for pH, hardness and lather."

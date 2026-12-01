@@ -28,7 +28,12 @@ def public_unit() -> Concept:
 
 
 def locked_unit() -> Concept:
-    return next(c for c in get_content().concepts.values() if not c.public and len(c.problems) >= 2)
+    """A unit that needs enrolment (and is part of the pilot)."""
+    return next(c for c in get_content().concepts.values() if not c.public and not c.locked and len(c.problems) >= 2)
+
+
+def pilot_locked_module():
+    return next(m for m in get_content().modules if m.locked)
 
 
 async def student(api, fake_google, sub: str = "g-1", email: str = "student@example.com") -> dict:
@@ -205,6 +210,23 @@ async def test_steps_and_enrolment_need_access(api, fake_google) -> None:
     await set_user(paid_until=None)
     r = await api.post("/v1/me/enrollments", json={"moduleId": m.id, "action": "start"}, headers=bearer(t))
     assert r.status_code == 403
+
+
+async def test_modules_and_units_outside_the_pilot_are_refused(api, fake_google) -> None:
+    t = await student(api, fake_google)
+    m = pilot_locked_module()
+    r = await api.post("/v1/me/enrollments", json={"moduleId": m.id, "action": "start"}, headers=bearer(t))
+    assert (r.status_code, r.json()["detail"]) == (403, "This isn't part of the pilot yet.")
+    r = await api.post("/v1/me/steps", json={"moduleId": m.id, "stepId": m.steps[0].id}, headers=bearer(t))
+    assert r.status_code == 403
+    # A student can still drop a module that was locked after they started it.
+    r = await api.post("/v1/me/enrollments", json={"moduleId": m.id, "action": "drop"}, headers=bearer(t))
+    assert r.status_code == 200, r.text
+    c = next(c for c in get_content().concepts.values() if c.locked)
+    r = await api.post(
+        "/v1/attempts", json={"unitId": c.id, "questionId": c.problems[0].id, "answer": "1"}, headers=bearer(t)
+    )
+    assert (r.status_code, r.json()["detail"]) == (403, "This isn't part of the pilot yet.")
 
 
 async def test_start_drop_and_completed_modules_stay_completed(api, fake_google) -> None:

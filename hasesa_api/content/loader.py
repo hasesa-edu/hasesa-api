@@ -30,6 +30,9 @@ from hasesa_api.content.models import (
     StepOutline,
 )
 
+# The message for anything a locked module or unit refuses.
+NOT_IN_PILOT = "This isn't part of the pilot yet."
+
 CONTENT_DIR = Path(__file__).resolve().parents[2] / "content"
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 _FRONT = re.compile(r"\A---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)(.*)\Z", re.DOTALL)
@@ -220,6 +223,11 @@ def load_content(root: Path = CONTENT_DIR) -> Content:
     for m in modules:
         if not concepts[m.publicSample].public:
             raise ContentError(f'Module {m.id}: publicSample "{m.publicSample}" must have public: true')
+    # A unit is locked when it isn't public and no open module uses it.
+    open_units = {u for m in modules if not m.locked for s in m.steps for u in s.units}
+    concepts = {
+        cid: c.model_copy(update={"locked": not c.public and cid not in open_units}) for cid, c in concepts.items()
+    }
     return Content(modules=modules, concepts=concepts)
 
 
@@ -272,11 +280,12 @@ def summarize(m: Module, content: Content) -> ModuleSummary:
         curriculum=module_curriculum(m, content.concepts),
         publicSample=SampleRef(id=sample.id, title=sample.title),
         featured=m.featured,
+        locked=m.locked,
     )
 
 
 def concept_summary(c: Concept) -> ConceptSummary:
-    return ConceptSummary(id=c.id, title=c.title, summary=c.summary, problemCount=len(c.problems))
+    return ConceptSummary(id=c.id, title=c.title, summary=c.summary, problemCount=len(c.problems), locked=c.locked)
 
 
 def client_problems(c: Concept) -> list[ClientProblem]:

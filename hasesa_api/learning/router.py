@@ -13,7 +13,7 @@ from pydantic import Field
 
 from hasesa_api import limits
 from hasesa_api.access import access_level, has_full_access
-from hasesa_api.content.loader import get_content
+from hasesa_api.content.loader import NOT_IN_PILOT, get_content
 from hasesa_api.content.models import Concept
 from hasesa_api.db import DbDep
 from hasesa_api.identity.deps import CurrentUserDep, OptionalUserDep
@@ -199,6 +199,8 @@ def _unit_for(unit_id: str, user: User | None) -> Concept:
     concept = service.find_concept(unit_id)
     if concept is None:
         raise HTTPException(status_code=400, detail="Unknown unit")
+    if concept.locked:
+        raise HTTPException(status_code=403, detail=NOT_IN_PILOT)
     if not concept.public and (user is None or not _full(user)):
         raise HTTPException(status_code=403, detail=LOCKED)
     return concept
@@ -285,6 +287,8 @@ async def save_step(body: StepIn, user: CurrentUserDep, db: DbDep) -> StepOut:
     m = get_content().module(body.module_id)
     if m is None or not any(s.id == body.step_id for s in m.steps):
         raise HTTPException(status_code=400, detail="Unknown step")
+    if m.locked:
+        raise HTTPException(status_code=403, detail=NOT_IN_PILOT)
     row = await service.save_step(db, user.id, m.id, body.step_id, done=body.done, notes=body.notes)
     return StepOut(step=StepStateOut(done=row.done, notes=row.notes))
 
@@ -293,8 +297,12 @@ async def save_step(body: StepIn, user: CurrentUserDep, db: DbDep) -> StepOut:
 async def enroll(body: EnrollIn, user: CurrentUserDep, db: DbDep) -> EnrollOut:
     """Start or drop a module. A signed-off module stays completed."""
     _require_full(user)
-    if get_content().module(body.module_id) is None:
+    m = get_content().module(body.module_id)
+    if m is None:
         raise HTTPException(status_code=400, detail="Unknown module")
+    # Dropping is still allowed, so a student can clear a module that was locked later.
+    if m.locked and body.action == "start":
+        raise HTTPException(status_code=403, detail=NOT_IN_PILOT)
     status = await service.set_enrollment(
         db, user.id, body.module_id, "active" if body.action == "start" else "dropped"
     )

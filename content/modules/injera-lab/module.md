@@ -3,6 +3,7 @@ title: Injera Lab
 tagline: The invisible bakers inside a bucket of teff batter
 disciplines: [biology, chemistry, mathematics]
 level: intermediate
+locked: true
 hook: "Teff flour and water sit in a covered bucket for three days. Nobody stirs in anything new, yet the batter bubbles, rises and turns sour, and on the mitad it fills with hundreds of little eyes. Who is doing all that work in the dark?"
 goal: "Find out which living things ferment injera batter, measure how temperature and food change their speed, track the acid they make, and use what you learn to run a controlled injera-baking experiment."
 whatYouBuild: "A fermentation lab: gas-collecting bottles for measuring yeast activity, a red-cabbage pH scale for tracking batter, an enzyme timing test, and two batches of injera fermented under different conditions, compared by eye count, pH and taste."

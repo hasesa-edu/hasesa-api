@@ -3,6 +3,7 @@ title: Colour from Plants
 tagline: Pull dyes from onion skins, coffee and karkade, and make them last
 disciplines: [chemistry, mathematics]
 level: intermediate
+locked: true
 hook: "Look at the border of a netela: a band of coloured tibeb on white cotton. Your guide drops a handful of onion skins into hot water, and minutes later the water is the colour of strong tea. Two white cloths go in. One comes out deep gold. The other comes out pale, and after one wash it is almost white again. Same dye, same pot. What made the difference?"
 goal: "Extract dyes from kitchen and market plants, find out how pH changes their colour and which are hidden mixtures, run a fair test of mordants and fastness, measure how dye concentration changes depth of shade, and dye a cloth with a recipe your own evidence supports."
 whatYouBuild: "A dye book: labelled cotton swatches for six plant dyes, pH colour charts, chromatograms, mordant and fastness test results scored by eye and by phone photo, and a dilution-series graph. You finish by dyeing your own cloth with the recipe that won."

@@ -109,6 +109,9 @@ class ModuleFront(_Model):
     signoff: Annotated[list[SignoffItem], Field(min_length=1)]
     publicSample: NonEmpty
     featured: bool = False
+    # Shown in the catalogue but not open yet (the Grade 9 Physics pilot): the
+    # overview stays public, while steps, guide notes and enrolment are refused.
+    locked: bool = False
 
 
 # ---------- loaded content ----------
@@ -117,6 +120,8 @@ class ModuleFront(_Model):
 class Concept(ConceptFront):
     id: str
     body: str
+    # Derived: true when the unit isn't public and only locked modules use it.
+    locked: bool = False
 
 
 class Step(StepFront):
@@ -185,6 +190,7 @@ class ModuleSummary(BaseModel):
     curriculum: list[CurriculumRef]
     publicSample: SampleRef
     featured: bool
+    locked: bool
 
 
 class ConceptSummary(BaseModel):
@@ -192,3 +198,4 @@ class ConceptSummary(BaseModel):
     title: str
     summary: str
     problemCount: int
+    locked: bool

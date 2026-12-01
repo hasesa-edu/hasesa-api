@@ -3,6 +3,7 @@ title: Foil Boat
 tagline: Make a sheet of foil carry a pile of coins
 disciplines: [physics, mathematics]
 level: beginner
+locked: true
 featured: true
 hook: "A steel bolt drops to the bottom of a bowl of water. Yet steel ships sail into Djibouti port carrying thousands of tonnes of Ethiopia's imports. The guide squeezes a sheet of foil into a ball and it sinks; a sheet of the same foil, folded into a boat, floats with a pile of coins inside. Same metal, same water. Why does one sink and the other float?"
 goal: "Find out why things float, measure the water a floating object pushes aside, then design a foil boat, predict how many coins it can carry, and test your prediction."

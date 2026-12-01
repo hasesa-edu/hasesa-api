@@ -20,17 +20,20 @@ from tests.test_accounts import bearer, profile, sign_in
 
 def test_contexts() -> None:
     c = get_content()
-    m, concept = c.modules[0], next(iter(c.concepts))
+    m = next(x for x in c.modules if not x.locked)
+    concept = next(k for k, x in c.concepts.items() if not x.locked)
     assert ctx.is_valid_context(f"m:{m.id}")
     assert ctx.is_valid_context(f"m:{m.id}/{m.steps[0].id}")
     assert ctx.is_valid_context(f"c:{concept}")
-    for bad in (None, 3, "", "m:nope", f"m:{m.id}/nope", "c:nope", "x:y"):
+    closed_m = next(x for x in c.modules if x.locked)
+    closed_c = next(k for k, x in c.concepts.items() if x.locked)
+    for bad in (None, 3, "", "m:nope", f"m:{m.id}/nope", "c:nope", "x:y", f"m:{closed_m.id}", f"c:{closed_c}"):
         assert not ctx.is_valid_context(bad), bad
 
 
 def test_prompt_grounds_on_the_page_and_never_includes_answers() -> None:
     c = get_content()
-    concept = next(x for x in c.concepts.values() if x.problems)
+    concept = next(x for x in c.concepts.values() if x.problems and not x.locked)
     p = build_system_prompt(f"c:{concept.id}", "- They have solved 0 of 3 problems in this unit.")
     assert p.startswith("You are the Hasesa lab assistant")
     assert f'the concept unit "{concept.title}"' in p

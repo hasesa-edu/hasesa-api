@@ -3,6 +3,7 @@ title: Clean Water
 tagline: Make muddy river water safe, step by step
 disciplines: [chemistry, biology]
 level: beginner
+locked: true
 featured: true
 hook: "Two jars of water from the same river. One is brown and cloudy, the other is crystal clear. The guide says neither is safe to drink yet. How can clear water still make you sick?"
 goal: "Design and build a treatment chain (settle, filter, disinfect) that turns muddy water clear and kills a harmless test microbe, and explain what each stage removes and what it can't."

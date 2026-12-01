@@ -236,8 +236,8 @@ async def test_public_concept_is_open_without_answers(client) -> None:
 
 
 async def test_locked_content_needs_sign_in(client) -> None:
-    locked = next(x for x in content.concepts.values() if not x.public)
-    m = content.modules[0]
+    locked = next(x for x in content.concepts.values() if not x.public and not x.locked)
+    m = next(x for x in content.modules if not x.locked)
     assert (await client.get(f"/v1/concepts/{locked.id}")).status_code == 401
     assert (await client.get(f"/v1/modules/{m.id}/steps/{m.steps[0].id}")).status_code == 401
     assert (await client.get(f"/v1/modules/{m.id}/guide")).status_code == 403
@@ -251,8 +251,48 @@ async def test_search_index_lists_everything_and_nothing_private(client) -> None
     data = r.json()
     assert len(data["modules"]) == len(content.modules)
     assert len(data["units"]) == len(content.concepts)
-    assert set(data["modules"][0]) == {"id", "title", "tagline", "mystery", "disciplines", "level", "hours"}
+    assert set(data["modules"][0]) == {"id", "title", "tagline", "mystery", "disciplines", "level", "hours", "locked"}
     assert set(data["units"][0]) == {"id", "title", "summary"}
+
+
+# ---------- the Grade 9 Physics pilot ----------
+
+PILOT = {
+    "bottle-rocket",
+    "catapult-range",
+    "clay-pot-fridge",
+    "keep-it-hot",
+    "krar-lab",
+    "lever-lift",
+    "pendulum-clock",
+    "sun-oven",
+    "better-stove",
+    "rift-valley-shake",
+    "sun-clock",
+}
+
+
+def test_only_pilot_modules_are_open() -> None:
+    assert {m.id for m in content.modules if not m.locked} == PILOT
+
+
+def test_a_unit_is_locked_only_when_no_open_module_uses_it() -> None:
+    open_units = {u for m in content.modules if not m.locked for u in module_units(m)}
+    for c in content.concepts.values():
+        assert c.locked == (not c.public and c.id not in open_units), c.id
+
+
+async def test_locked_module_shows_its_overview_but_nothing_else(client) -> None:
+    m = next(x for x in content.modules if x.locked)
+    r = await client.get(f"/v1/modules/{m.id}")
+    assert r.status_code == 200 and r.json()["locked"] is True
+    for path in (f"/v1/modules/{m.id}/steps/{m.steps[0].id}", f"/v1/modules/{m.id}/guide"):
+        r = await client.get(path)
+        assert (r.status_code, r.json()["detail"]) == (403, "This isn't part of the pilot yet."), path
+    c = next(x for x in content.concepts.values() if x.locked)
+    assert (await client.get(f"/v1/concepts/{c.id}")).status_code == 403
+    listed = {x["id"]: x["locked"] for x in (await client.get("/v1/modules")).json()}
+    assert {k for k, v in listed.items() if not v} == PILOT
 
 
 def _basic(client_id: str, secret: str) -> dict:

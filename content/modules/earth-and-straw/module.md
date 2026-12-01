@@ -3,6 +3,7 @@ title: Earth & Straw
 tagline: Find the best mud to build a house
 disciplines: [physics, chemistry, technology]
 level: beginner
+locked: true
 hook: "Millions of Ethiopian homes are chika bet: a wooden frame plastered with mud and teff straw. The guide holds up two little mud bars made from the same soil. One is cracked, curled and snaps in your fingers. The other is smooth and strong. The only difference is what was mixed in. What turns mud into a wall?"
 goal: "Find out what soil is made of, run a fair test of mud-brick mixes (clay, sand, straw and a stabiliser), measure shrinkage, cracking, strength and resistance to rain, and recommend the best mix with data."
 whatYouBuild: "A set of test bricks and bars in six mixes, a jar test of your own soil, a homemade bending tester loaded with a bucket of sand, and a small chika panel (a stick frame plastered with your recommended mix)."

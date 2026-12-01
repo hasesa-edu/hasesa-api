@@ -32,11 +32,13 @@ def parse(value: object) -> Parsed | None:
         return None
     c = get_content()
     if value.startswith("c:"):
-        return Parsed("concept", concept_id=value[2:]) if value[2:] in c.concepts else None
+        # Locked units and modules aren't open in the pilot, so they give no grounding.
+        concept = c.concepts.get(value[2:])
+        return Parsed("concept", concept_id=concept.id) if concept and not concept.locked else None
     if value.startswith("m:"):
         module_id, sep, step_id = value[2:].partition("/")
         m = c.module(module_id)
-        if m is None:
+        if m is None or m.locked:
             return None
         if not sep:
             return Parsed("module", module_id=module_id)
