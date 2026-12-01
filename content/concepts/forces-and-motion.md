@@ -4,8 +4,8 @@ summary: Pushes, pulls and Newton's three laws, the rules behind every launch, c
 status: ai-draft
 public: true
 curriculum:
-  - { subject: physics, grade: 9, unit: "Motion in one dimension" }
-  - { subject: physics, grade: 9, unit: "Force and Newton's laws of motion" }
+  - { subject: physics, grade: 9, unit: "Force, Work, Energy and Power", code: "4.1–4.2" }
+  - { subject: physics, grade: 9, unit: "Motion in a Straight Line", code: "3.4" }
 problems:
   - id: rocket-third-law
     type: mcq

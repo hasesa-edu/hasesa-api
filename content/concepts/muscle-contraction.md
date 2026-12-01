@@ -4,8 +4,8 @@ summary: How muscles shorten, why they can only pull, and how tendons and bones 
 status: ai-draft
 public: false
 curriculum:
+  - { subject: physics, grade: 9, unit: "Simple Machines", code: "5.4" }
   - { subject: biology, grade: 10, unit: "Support and movement in humans" }
-  - { subject: physics, grade: 9, unit: "Simple machines and moments" }
 problems:
   - id: only-pull
     type: mcq

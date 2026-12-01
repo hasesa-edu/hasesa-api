@@ -4,6 +4,7 @@ summary: Everything that can vibrate has a natural frequency, and small pushes a
 status: ai-draft
 public: false
 curriculum:
+  - { subject: physics, grade: 9, unit: "Mechanical Oscillation and Sound Wave", code: "6.2" }
   - { subject: physics, grade: 11, unit: "Oscillations and simple harmonic motion" }
   - { subject: physics, grade: 12, unit: "Alternating current circuits" }
 problems:

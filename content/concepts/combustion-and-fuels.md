@@ -4,9 +4,9 @@ summary: What a fire needs, what burning makes, why smoke and carbon monoxide co
 status: ai-draft
 public: false
 curriculum:
+  - { subject: physics, grade: 9, unit: "Force, Work, Energy and Power", code: "4.6" }
   - { subject: chemistry, grade: 9, unit: "Chemical reactions and equations" }
   - { subject: chemistry, grade: 10, unit: "Hydrocarbons and their natural sources" }
-  - { subject: physics, grade: 9, unit: "Work, energy and power" }
 problems:
   - id: lid-on-fire
     type: mcq

@@ -4,8 +4,9 @@ summary: Why Africa is slowly splitting apart through Ethiopia, what an earthqua
 status: ai-draft
 public: true
 curriculum:
+  - { subject: physics, grade: 9, unit: "Motion in a Straight Line", code: "3.2" }
+  - { subject: physics, grade: 9, unit: "Mechanical Oscillation and Sound Wave", code: "6.3" }
   - { subject: physics, grade: 10, unit: "Waves" }
-  - { subject: physics, grade: 9, unit: "Motion in one dimension" }
 problems:
   - id: p-wave-time
     type: numeric

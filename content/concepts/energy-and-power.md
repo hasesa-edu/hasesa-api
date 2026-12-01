@@ -4,7 +4,8 @@ summary: How much energy it takes to heat things, how fast energy flows (power),
 status: ai-draft
 public: false
 curriculum:
-  - { subject: physics, grade: 9, unit: "Work, energy and power" }
+  - { subject: physics, grade: 9, unit: "Force, Work, Energy and Power", code: "4.6" }
+  - { subject: physics, grade: 9, unit: "Temperature and Thermometry", code: "7.3" }
   - { subject: physics, grade: 10, unit: "Thermal energy and its transfer" }
 problems:
   - id: heat-water

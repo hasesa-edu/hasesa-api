@@ -259,6 +259,8 @@ async def test_search_index_lists_everything_and_nothing_private(client) -> None
 
 PILOT = {
     "bottle-rocket",
+    "motion-lab",
+    "thermometer",
     "catapult-range",
     "clay-pot-fridge",
     "keep-it-hot",

@@ -4,7 +4,7 @@ summary: How Earth's spin and tilt move the sun across our sky, why days in Ethi
 status: ai-draft
 public: false
 curriculum:
-  - { subject: physics, grade: 9, unit: "Physical quantities and measurement" }
+  - { subject: physics, grade: 9, unit: "Physical Quantities", code: "2.1" }
   - { subject: physics, grade: 7, unit: "The Earth in space" }
   - { subject: mathematics, grade: 9, unit: "Trigonometry: right-angled triangles" }
   - { subject: mathematics, grade: 10, unit: "Trigonometric functions" }

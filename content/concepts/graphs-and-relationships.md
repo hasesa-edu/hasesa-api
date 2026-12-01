@@ -4,9 +4,9 @@ summary: Turn a table of results into a graph, draw a line of best fit, and read
 status: ai-draft
 public: false
 curriculum:
+  - { subject: physics, grade: 9, unit: "Motion in a Straight Line", code: "3.6" }
   - { subject: mathematics, grade: 9, unit: "Linear equations and graphs" }
   - { subject: mathematics, grade: 10, unit: "Relations and functions" }
-  - { subject: physics, grade: 9, unit: "Physics and measurement" }
 problems:
   - id: which-axis
     type: mcq

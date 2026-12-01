@@ -4,8 +4,8 @@ summary: Writing very big and very small numbers as a number times a power of te
 status: ai-draft
 public: false
 curriculum:
+  - { subject: physics, grade: 9, unit: "Physical Quantities", code: "2.1, 2.4" }
   - { subject: mathematics, grade: 9, unit: "The number system: exponents and standard form" }
-  - { subject: physics, grade: 9, unit: "Physical quantities and measurement" }
 problems:
   - id: light-speed-written
     type: mcq

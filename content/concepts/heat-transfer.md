@@ -4,7 +4,7 @@ summary: Conduction, convection and radiation - the three ways heat moves - and 
 status: ai-draft
 public: true
 curriculum:
-  - { subject: physics, grade: 9, unit: "Heat and temperature" }
+  - { subject: physics, grade: 9, unit: "Temperature and Thermometry", code: "7.1–7.3" }
   - { subject: physics, grade: 10, unit: "Thermal energy and its transfer" }
 problems:
   - id: black-can

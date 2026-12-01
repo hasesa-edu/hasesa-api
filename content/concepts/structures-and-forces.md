@@ -4,7 +4,7 @@ summary: Tension and compression, why triangles are strong, and the tricks engin
 status: ai-draft
 public: false
 curriculum:
-  - { subject: physics, grade: 9, unit: "Force and Newton's laws of motion" }
+  - { subject: physics, grade: 9, unit: "Force, Work, Energy and Power", code: "4.1" }
   - { subject: physics, grade: 11, unit: "Equilibrium and elasticity" }
 problems:
   - id: triangle

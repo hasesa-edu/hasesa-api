@@ -4,7 +4,8 @@ summary: Why a thrown ball follows a curve, how long it stays in the air, and ho
 status: ai-draft
 public: false
 curriculum:
-  - { subject: physics, grade: 9, unit: "Motion in one dimension" }
+  - { subject: physics, grade: 9, unit: "Motion in a Straight Line", code: "3.2–3.5" }
+  - { subject: physics, grade: 9, unit: "Force, Work, Energy and Power", code: "4.5" }
   - { subject: physics, grade: 11, unit: "Two-dimensional motion: projectiles" }
 problems:
   - id: horizontal-speed

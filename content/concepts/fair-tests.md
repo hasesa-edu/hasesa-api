@@ -4,8 +4,8 @@ summary: How to design an experiment that really answers your question, and how 
 status: ai-draft
 public: true
 curriculum:
+  - { subject: physics, grade: 9, unit: "Physical Quantities", code: "2.2" }
   - { subject: biology, grade: 9, unit: "Biology and the scientific method" }
-  - { subject: physics, grade: 9, unit: "Physics and measurement" }
   - { subject: mathematics, grade: 9, unit: "Statistics: mean and range" }
 problems:
   - id: dependent-variable
