@@ -20,8 +20,11 @@ Problem = McqProblem | NumericProblem
 TEST_OUT_PASS = 0.8
 
 # [0-9], not \d: Python's \d also matches non-ASCII digits, JavaScript's doesn't.
-_SCI = re.compile(r"^([-+]?[0-9]*\.?[0-9]+)\s*[x×*]\s*10\s*\^\s*([-+]?[0-9]+)$", re.IGNORECASE)
-_PLAIN = re.compile(r"^[-+]?([0-9]+\.?[0-9]*|\.[0-9]+)(e[-+]?[0-9]+)?$", re.IGNORECASE)
+# Each number has one way to match. The website's \d*\.?\d+ accepts the same
+# strings, but its digit runs overlap, so a long digit string that fails takes
+# quadratic time.
+_SCI = re.compile(r"^([-+]?(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+))\s*[x×*]\s*10\s*\^\s*([-+]?[0-9]+)$", re.IGNORECASE)
+_PLAIN = re.compile(r"^[-+]?([0-9]+(?:\.[0-9]*)?|\.[0-9]+)(e[-+]?[0-9]+)?$", re.IGNORECASE)
 _DIGITS = re.compile(r"^[0-9]+$")
 
 

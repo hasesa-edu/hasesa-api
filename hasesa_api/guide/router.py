@@ -40,24 +40,23 @@ class RosterStudent(RowModel):
     paid_until: datetime | None
 
 
-class RosterAttempt(RowModel):
+class RosterAttemptSummary(RowModel):
     user_id: str
-    unit_id: str
-    question_id: str
-    correct: bool
-    created_at: datetime
+    last_attempt_at: datetime
+    # Questions with 3+ wrong tries and no right one.
+    stuck_questions: int
 
 
 class RosterOut(ApiModel):
-    """Raw progress for every student on the tracker. The website summarises it
-    (lib/summary.ts) until that logic moves here with analytics in phase 7."""
+    """Progress for every student on the tracker. The website summarises the
+    module rows (lib/summary.ts); answers come already summarised per student."""
 
     students: list[RosterStudent]
     enrollments: list[EnrollmentRow]
     steps: list[StepRow]
     units: list[UnitRow]
     signoffs: list[SignoffRow]
-    attempts: list[RosterAttempt]
+    attempt_summaries: list[RosterAttemptSummary]
 
 
 class StudentOut(ApiModel):
@@ -112,7 +111,7 @@ async def _require_student(db: DbDep, student_id: str) -> None:
 
 @router.get("/roster")
 async def roster(guide: GuideDep, db: DbDep, response: Response) -> RosterOut:
-    """Everyone enrolled now, plus anyone who has started a module."""
+    """Every student who has started a module, answered a question or been assigned a unit."""
     response.headers["Cache-Control"] = "private, no-store"
     r = await service.roster_data(db)
     return RosterOut.model_validate(r, from_attributes=True)

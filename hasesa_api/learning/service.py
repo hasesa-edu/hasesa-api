@@ -5,13 +5,14 @@ Ported from hasesa-lab-web lib/progress.ts and lib/certificates.ts. The rules
 the website reads and writes the same tables until every part has switched over.
 """
 
+import math
 import re
 import uuid
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
 from typing import Any, Literal
 
-from sqlalchemy import select, update
+from sqlalchemy import func, select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import aliased
@@ -32,6 +33,8 @@ from hasesa_api.models import (
 
 MAX_NOTES = 4000
 MAX_ANSWER = 200
+# A student may take each unit's test-out once per this long.
+TEST_OUT_COOLDOWN = timedelta(minutes=10)
 CERTIFICATE_CODE = re.compile(r"^[A-Z0-9]{4}-[A-Z0-9]{6}$")
 
 
@@ -229,6 +232,21 @@ class GradedAnswer:
     correct: bool
 
 
+async def test_out_wait_minutes(db: AsyncSession, user_id: str, unit_id: str) -> int:
+    """Minutes until this student may take this unit's test-out again (0 = now)."""
+    last = await db.scalar(
+        select(func.max(QuestionAttempt.created_at)).where(
+            QuestionAttempt.user_id == user_id,
+            QuestionAttempt.unit_id == unit_id,
+            QuestionAttempt.mode == "testout",
+        )
+    )
+    if last is None:
+        return 0
+    left = last + TEST_OUT_COOLDOWN - _now()
+    return max(0, math.ceil(left.total_seconds() / 60))
+
+
 @dataclass
 class GradedTestOut:
     score: int
@@ -244,7 +262,8 @@ async def grade_test_out(
     results = []
     for p in concept.problems:
         raw = answers.get(p.id)
-        answer = raw if isinstance(raw, str) else ""
+        # Too long counts as unanswered, as a single answer over MAX_ANSWER is refused.
+        answer = raw if isinstance(raw, str) and len(raw) <= MAX_ANSWER else ""
         results.append(GradedAnswer(problem=p, answer=answer, correct=answer != "" and is_correct(p, answer)))
     score = js_round(sum(r.correct for r in results) / len(results) * 100)
     unit = None

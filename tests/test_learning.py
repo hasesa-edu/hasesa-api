@@ -156,6 +156,36 @@ async def test_failed_test_out_leaves_the_unit_started(api, fake_google) -> None
     assert r.json()["unit"] == {"status": "started", "score": 0}
 
 
+async def test_failed_test_out_hides_the_answers_and_passed_one_shows_them(api, fake_google) -> None:
+    c = public_unit()
+    r = await api.post("/v1/attempts/testout", json={"unitId": c.id, "answers": {}})
+    assert r.json()["passed"] is False
+    assert all(x["answer"] is None and x["explanation"] is None for x in r.json()["results"])
+
+    r = await api.post("/v1/attempts/testout", json={"unitId": c.id, "answers": {p.id: right(p) for p in c.problems}})
+    assert r.json()["passed"] is True
+    assert all(x["answer"] and x["explanation"] for x in r.json()["results"])
+
+
+async def test_a_student_waits_before_taking_the_same_test_out_again(api, fake_google) -> None:
+    t = await student(api, fake_google)
+    c = locked_unit()
+    r = await api.post("/v1/attempts/testout", json={"unitId": c.id, "answers": {}}, headers=bearer(t))
+    assert r.status_code == 200
+    r = await api.post("/v1/attempts/testout", json={"unitId": c.id, "answers": {}}, headers=bearer(t))
+    assert r.status_code == 429
+    assert "10 minutes" in r.json()["detail"]
+    assert r.headers["retry-after"] == "600"
+
+
+async def test_an_overlong_test_out_answer_counts_as_unanswered(api) -> None:
+    c = public_unit()
+    answers = {p.id: right(p) for p in c.problems}
+    answers[c.problems[0].id] = right(c.problems[0]) + " " * 300
+    r = await api.post("/v1/attempts/testout", json={"unitId": c.id, "answers": answers})
+    assert r.json()["results"][0]["correct"] is False
+
+
 async def test_signed_out_test_out_on_a_public_unit_is_graded_but_not_saved(api) -> None:
     c = public_unit()
     r = await api.post("/v1/attempts/testout", json={"unitId": c.id, "answers": {p.id: right(p) for p in c.problems}})
