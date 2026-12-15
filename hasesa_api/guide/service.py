@@ -5,7 +5,7 @@ import uuid
 from dataclasses import dataclass
 from datetime import UTC, datetime
 
-from sqlalchemy import delete, exists, or_, select, update
+from sqlalchemy import delete, exists, func, or_, select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -39,6 +39,17 @@ async def student_exists(db: AsyncSession, student_id: str) -> bool:
     return bool(await db.scalar(select(exists().where(User.id == student_id))))
 
 
+# Wrong tries on one question, never answered right, before the tracker flags it.
+STUCK_AFTER = 3
+
+
+@dataclass
+class AttemptSummary:
+    user_id: str
+    last_attempt_at: datetime
+    stuck_questions: int
+
+
 @dataclass
 class RosterData:
     students: list[User]
@@ -46,21 +57,20 @@ class RosterData:
     steps: list[StepProgress]
     units: list[UnitProgress]
     signoffs: list[Signoff]
-    attempts: list[QuestionAttempt]
+    attempt_summaries: list[AttemptSummary]
 
 
-async def roster_data(db: AsyncSession, now: datetime | None = None) -> RosterData:
-    """Every student the guide should see: anyone currently enrolled, plus anyone
-    who has started a module (so lapsed students don't vanish mid-module)."""
-    now = now or datetime.now(UTC)
-    started = select(ModuleEnrollment.user_id)
-    users = (
-        await db.scalars(
-            select(User)
-            .where(or_(User.paid_until > now, User.id.in_(started)), User.role != "guide")
-            .order_by(User.display_name)
-        )
-    ).all()
+async def roster_data(db: AsyncSession) -> RosterData:
+    """Every student the guide should see: anyone who has started a module,
+    answered a question or been assigned a unit. (Not paid_until: every new
+    account gets the pilot's date, so that would be everyone who ever signed in.)
+    Answers are summarised here, because the raw rows grow without limit."""
+    active = or_(
+        User.id.in_(select(ModuleEnrollment.user_id)),
+        User.id.in_(select(QuestionAttempt.user_id)),
+        User.id.in_(select(UnitAssignment.student_id)),
+    )
+    users = (await db.scalars(select(User).where(active, User.role != "guide").order_by(User.display_name))).all()
     ids = [u.id for u in users]
     if not ids:
         return RosterData([], [], [], [], [], [])
@@ -74,8 +84,31 @@ async def roster_data(db: AsyncSession, now: datetime | None = None) -> RosterDa
         steps=await rows(StepProgress, StepProgress.user_id),
         units=await rows(UnitProgress, UnitProgress.user_id),
         signoffs=await rows(Signoff, Signoff.user_id),
-        attempts=await rows(QuestionAttempt, QuestionAttempt.user_id),
+        attempt_summaries=await attempt_summaries(db, ids),
     )
+
+
+async def attempt_summaries(db: AsyncSession, user_ids: list[str]) -> list[AttemptSummary]:
+    """Per student: when they last answered, and how many questions they've got
+    wrong STUCK_AFTER or more times without ever getting right."""
+    q = QuestionAttempt
+    per_question = (
+        select(
+            q.user_id,
+            func.max(q.created_at).label("last"),
+            func.count().filter(q.correct.is_(False)).label("wrong"),
+            func.bool_or(q.correct).label("right"),
+        )
+        .where(q.user_id.in_(user_ids))
+        .group_by(q.user_id, q.unit_id, q.question_id)
+        .subquery()
+    )
+    stmt = select(
+        per_question.c.user_id,
+        func.max(per_question.c.last),
+        func.count().filter(per_question.c.wrong >= STUCK_AFTER, per_question.c.right.is_(False)),
+    ).group_by(per_question.c.user_id)
+    return [AttemptSummary(user_id=u, last_attempt_at=last, stuck_questions=n) for u, last, n in await db.execute(stmt)]
 
 
 async def student_attempts(db: AsyncSession, student_id: str) -> list[QuestionAttempt]:

@@ -135,3 +135,12 @@ def test_score_unit_not_complete_until_every_problem_is_right() -> None:
 def test_score_unit_ignores_removed_problems() -> None:
     r = score_unit(["a"], [A("gone", True, t(1))])
     assert (r.first_try_pct, r.all_correct, r.answered) == (0, False, 0)
+
+
+def test_long_digit_strings_are_rejected_quickly() -> None:
+    import time
+
+    start = time.perf_counter()
+    for raw in ("1" * 50_000 + "a", "1" * 50_000 + " x 10^a", "." + "1" * 50_000 + "e"):
+        assert parse_number(raw) is None
+    assert time.perf_counter() - start < 0.5

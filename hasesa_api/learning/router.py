@@ -58,8 +58,9 @@ class TestOutIn(ApiModel):
 class TestOutResultOut(ApiModel):
     id: str
     correct: bool
-    explanation: str
-    answer: str
+    # Only after a pass; otherwise a test-out would hand out the answer key.
+    explanation: str | None
+    answer: str | None
 
 
 class TestOutOut(ApiModel):
@@ -241,6 +242,13 @@ async def test_out(body: TestOutIn, user: OptionalUserDep, db: DbDep) -> TestOut
     """Grade a whole unit at once. Passing (80%) marks the unit tested out."""
     concept = _unit_for(body.unit_id, user)
     if user:
+        wait = await service.test_out_wait_minutes(db, user.id, concept.id)
+        if wait:
+            raise limits.slow_down(
+                f"You can take this test-out again in {wait} minute{'s' if wait != 1 else ''}. "
+                "Work through the practice problems meanwhile.",
+                wait * 60,
+            )
         await limits.check_answers(db, user.id, adding=len(concept.problems))
     r = await service.grade_test_out(db, user.id if user else None, concept, body.answers)
     return TestOutOut(
@@ -248,7 +256,10 @@ async def test_out(body: TestOutIn, user: OptionalUserDep, db: DbDep) -> TestOut
         passed=r.passed,
         results=[
             TestOutResultOut(
-                id=x.problem.id, correct=x.correct, explanation=x.problem.explanation, answer=answer_text(x.problem)
+                id=x.problem.id,
+                correct=x.correct,
+                explanation=x.problem.explanation if r.passed else None,
+                answer=answer_text(x.problem) if r.passed else None,
             )
             for x in r.results
         ],

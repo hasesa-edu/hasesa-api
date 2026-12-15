@@ -9,6 +9,7 @@ from hasesa_api import config, db
 from hasesa_api.content.loader import get_content
 from hasesa_api.models import ModuleEnrollment, Payment, User
 from tests.test_accounts import bearer, profile, sign_in
+from tests.test_learning import right
 
 pytestmark = pytest.mark.anyio
 
@@ -64,22 +65,32 @@ async def test_roster_lists_enrolled_and_started_students_but_not_guides(api, fa
     student, guide = people
     lapsed = await account(api, fake_google, "l", "lapsed@example.com", paid_until=datetime(2020, 1, 1, tzinfo=UTC))
     await account(api, fake_google, "n", "never@example.com", paid_until=None)
+    await account(api, fake_google, "i", "idle@example.com")  # enrolled until the pilot ends, but never active
     m = get_content().modules[0]
     async with db.get_sessionmaker()() as s:
         s.add(ModuleEnrollment(user_id=lapsed["user_id"], module_id=m.id, status="active"))
         await s.commit()
-    c = next(x for x in get_content().concepts.values() if x.public)
-    await api.post(
-        "/v1/attempts", json={"unitId": c.id, "questionId": c.problems[0].id, "answer": "1"}, headers=bearer(student)
-    )
+    c = next(x for x in get_content().concepts.values() if x.public and len(x.problems) >= 2)
+    p, q = c.problems[0], c.problems[1]
+    # Three wrong tries on p (stuck), three wrong then one right on q (not stuck).
+    for question, answer in [(p, "zzz")] * 3 + [(q, "zzz")] * 3 + [(q, right(q))]:
+        r = await api.post(
+            "/v1/attempts",
+            json={"unitId": c.id, "questionId": question.id, "answer": answer},
+            headers=bearer(student),
+        )
+        assert r.status_code == 200, r.text
 
     r = await api.get("/v1/guide/roster", headers=bearer(guide))
     assert r.status_code == 200, r.text
     body = r.json()
     assert sorted(s["email"] for s in body["students"]) == ["lapsed@example.com", "student@example.com"]
     assert [e["userId"] for e in body["enrollments"]] == [lapsed["user_id"]]
-    assert [a["userId"] for a in body["attempts"]] == [student["user_id"]]
-    assert set(body["attempts"][0]) == {"userId", "unitId", "questionId", "correct", "createdAt"}
+    assert "attempts" not in body
+    [summary] = body["attemptSummaries"]
+    assert summary["userId"] == student["user_id"]
+    assert summary["stuckQuestions"] == 1
+    assert summary["lastAttemptAt"]
 
 
 async def test_student_page_has_account_progress_and_newest_answers_first(api, people) -> None:
